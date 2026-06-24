@@ -1,13 +1,16 @@
 {
   "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.inlineSuggest.enabled": true,
   "editor.fontFamily": "'MesloLGMDZ Nerd Font Mono', monospace",
   "terminal.external.linuxExec": "kitty",
   "git.autofetch": true,
   "git.enableSmartCommit": true,
+  "workbench.secondarySideBar.showLabels": false,
   "workbench.iconTheme": "material-icon-theme",
   "code-runner.clearPreviousOutput": true,
   "code-runner.runInTerminal": true,
   "cSpell.language": "en, pt-br",
+  "rust-analyzer.restartServerOnConfigChange": true,
   "godotTools.editorPath.godot4": "godot-mono",
   "godotTools.lsp.serverPort": 6005,
   "code-runner.executorMap": {
@@ -67,14 +70,23 @@
     "erlang": "escript",
     "spwn": "spwn build",
     "pkl": "cd $dir && pkl eval -f yaml $fileName -o $fileNameWithoutExt.yaml",
-    "gleam": "gleam run -m $fileNameWithoutExt"
+    "gleam": "gleam run -m $fileNameWithoutExt",
   },
   "[csharp]": {
     "editor.maxTokenizationLineLength": 2500,
-    "editor.defaultFormatter": "muhammad-sammy.csharp"
+    "editor.defaultFormatter": "muhammad-sammy.csharp",
   },
   "[shellscript]": {
-    "editor.defaultFormatter": "mads-hartmann.bash-ide-vscode"
+    "editor.defaultFormatter": "mads-hartmann.bash-ide-vscode",
   },
-  "workbench.colorTheme": "One Dark Pro Darker"
+  "workbench.colorTheme": "One Dark Pro Darker",
+  "[php]": {
+    "editor.defaultFormatter": "bmewburn.vscode-intelephense-client",
+  },
+  "[blade]": {
+    "editor.defaultFormatter": "DEVSENSE.phptools-vscode",
+  },
+  "[rust]": {
+    "editor.defaultFormatter": "rust-lang.rust-analyzer",
+  },
 }
