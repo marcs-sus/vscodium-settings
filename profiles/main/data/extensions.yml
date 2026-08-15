@@ -8,6 +8,10 @@ enabled:
     uuid: a41c1549-4053-44d4-bf30-60fc809b4a86
   - id: Continue.continue
     uuid: c8d442ab-9ee3-4891-a5b0-994f14f54c94
+  - id: Dart-Code.dart-code
+    uuid: f57f68ea-9ee8-42b5-9a97-041d3e4278c4
+  - id: Dart-Code.flutter
+    uuid: f6c3ec04-6057-4d9c-b997-69cba07a6158
   - id: DEVSENSE.composer-php-vscode
     uuid: eed2a934-7bb6-4a5b-a29d-353077efd839
   - id: DEVSENSE.intelli-php-vscode
@@ -56,6 +60,8 @@ enabled:
     uuid: f6dbd813-b0a0-42c1-90ea-10dde9d925a7
   - id: streetsidesoftware.code-spell-checker-portuguese-brazilian
     uuid: a669e675-9cb2-48a8-983d-33a1c4ed10ef
+  - id: sumneko.lua
+    uuid: 3a15b5a7-be12-47e3-8445-88ee3eabc8b2
   - id: timonwong.shellcheck
     uuid: f95d8fff-f70a-4ae5-bb06-5c47ddbc8fc6
   - id: zhuangtongfa.material-theme
