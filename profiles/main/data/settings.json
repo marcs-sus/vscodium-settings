@@ -1,4 +1,5 @@
 {
+  "terminal.integrated.initialHint": false,
   "editor.defaultFormatter": "esbenp.prettier-vscode",
   "editor.inlineSuggest.enabled": true,
   "editor.fontFamily": "'MesloLGMDZ Nerd Font Mono', monospace",
@@ -13,6 +14,35 @@
   "rust-analyzer.restartServerOnConfigChange": true,
   "godotTools.editorPath.godot4": "godot-mono",
   "godotTools.lsp.serverPort": 6005,
+  "nix.enableLanguageServer": true,
+  "nix.serverPath": "nil",
+  "nix.serverSettings": {
+    "nil": {
+      "formatting": {
+        "command": ["nixfmt"],
+      },
+    },
+  },
+  "[csharp]": {
+    "editor.maxTokenizationLineLength": 2500,
+    "editor.defaultFormatter": "muhammad-sammy.csharp",
+  },
+  "[shellscript]": {
+    "editor.defaultFormatter": "mads-hartmann.bash-ide-vscode",
+  },
+  "workbench.colorTheme": "One Dark Pro Darker",
+  "[php]": {
+    "editor.defaultFormatter": "bmewburn.vscode-intelephense-client",
+  },
+  "[blade]": {
+    "editor.defaultFormatter": "DEVSENSE.phptools-vscode",
+  },
+  "[rust]": {
+    "editor.defaultFormatter": "rust-lang.rust-analyzer",
+  },
+  "[nix]": {
+    "editor.defaultFormatter": "jnoortheen.nix-ide",
+  },
   "code-runner.executorMap": {
     "javascript": "node",
     "java": "cd $dir && javac $fileName && java $fileNameWithoutExt",
@@ -71,22 +101,5 @@
     "spwn": "spwn build",
     "pkl": "cd $dir && pkl eval -f yaml $fileName -o $fileNameWithoutExt.yaml",
     "gleam": "gleam run -m $fileNameWithoutExt",
-  },
-  "[csharp]": {
-    "editor.maxTokenizationLineLength": 2500,
-    "editor.defaultFormatter": "muhammad-sammy.csharp",
-  },
-  "[shellscript]": {
-    "editor.defaultFormatter": "mads-hartmann.bash-ide-vscode",
-  },
-  "workbench.colorTheme": "One Dark Pro Darker",
-  "[php]": {
-    "editor.defaultFormatter": "bmewburn.vscode-intelephense-client",
-  },
-  "[blade]": {
-    "editor.defaultFormatter": "DEVSENSE.phptools-vscode",
-  },
-  "[rust]": {
-    "editor.defaultFormatter": "rust-lang.rust-analyzer",
   },
 }
