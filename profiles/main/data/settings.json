@@ -18,6 +18,8 @@
   "python.languageServer": "Default",
   "redhat.telemetry.enabled": false,
   "qt-qml.qmlls.useQmlImportPathEnvVar": true,
+  "qt-qml.doNotAskForQmllsDownload": true,
+  "qt-qml.qmlls.customExePath": "/usr/bin/qmlls6",
   "workbench.editorAssociations": {
     "{git,gitlens,chat-editing-snapshot-text-model,copilot,git-graph,git-graph-3}:/**/*.qrc": "default",
     "*.qrc": "qt-core.qrcEditor",
@@ -52,6 +54,9 @@
   },
   "[rust]": {
     "editor.defaultFormatter": "rust-lang.rust-analyzer",
+  },
+  "[qml]": {
+    "editor.defaultFormatter": "theqtcompany.qt-qml",
   },
   "[nix]": {
     "editor.defaultFormatter": "jnoortheen.nix-ide",
