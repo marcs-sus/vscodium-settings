@@ -3,6 +3,7 @@
   "editor.defaultFormatter": "esbenp.prettier-vscode",
   "editor.inlineSuggest.enabled": true,
   "editor.fontFamily": "'MesloLGMDZ Nerd Font Mono', monospace",
+  "workbench.colorTheme": "One Dark Pro Darker",
   "terminal.external.linuxExec": "kitty",
   "git.autofetch": true,
   "git.enableSmartCommit": true,
@@ -14,6 +15,19 @@
   "rust-analyzer.restartServerOnConfigChange": true,
   "godotTools.editorPath.godot4": "godot-mono",
   "godotTools.lsp.serverPort": 6005,
+  "python.languageServer": "Default",
+  "redhat.telemetry.enabled": false,
+  "qt-qml.qmlls.useQmlImportPathEnvVar": true,
+  "workbench.editorAssociations": {
+    "{git,gitlens,chat-editing-snapshot-text-model,copilot,git-graph,git-graph-3}:/**/*.qrc": "default",
+    "*.qrc": "qt-core.qrcEditor",
+  },
+  "qt-core.additionalQtPaths": [
+    {
+      "name": "Qt-5.15.19-linux-g++-x86_64_from_PATH",
+      "path": "/usr/bin/qmake",
+    },
+  ],
   "nix.enableLanguageServer": true,
   "nix.serverPath": "nil",
   "nix.serverSettings": {
@@ -30,7 +44,6 @@
   "[shellscript]": {
     "editor.defaultFormatter": "mads-hartmann.bash-ide-vscode",
   },
-  "workbench.colorTheme": "One Dark Pro Darker",
   "[php]": {
     "editor.defaultFormatter": "bmewburn.vscode-intelephense-client",
   },

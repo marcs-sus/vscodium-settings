@@ -1,5 +1,6 @@
 bmewburn.vscode-intelephense-client: '{"intelephenseVersion":"1.18.2"}'
 Continue.continue: '{"hasBeenInstalled":true}'
+Dart-Code.dart-code: '{"experiment-sdkDaps":37,"experiment-sdkDaps-hasActivated":true,"lastSeenVersion":"3.142.0","hasPrompted.use_recommended_settings":true}'
 DEVSENSE.intelli-php-vscode: '{"welcome.lastversion":"0.12","intelliphp.texp":"Thu,
   09 Apr 2026 23:40:23 GMT","intelliphp.tnot":1}'
 DEVSENSE.phptools-vscode: '{"welcome.lastversion":"1.71"}'
@@ -8,6 +9,1095 @@ ms-dotnettools.vscode-dotnet-runtime: '{"installed":[]}'
 ms-python.debugpy: '{"PYTHON_GLOBAL_STORAGE_KEYS":[{"key":"PYTHON_EXTENSION_GLOBAL_STORAGE_KEYS","defaultValue":[]}]}'
 ms-python.vscode-python-envs: '{"globalSettingsMigration.systemEnvManagerRemoved":true}'
 streetsidesoftware.code-spell-checker: '{"showDecorations":true}'
+theqtcompany.qt-core: "{\"globaladditionalQtPaths\":[{\"name\":\"Qt-5.15.19-lin\
+  ux-g++-x86_64_from_PATH\",\"path\":\"/usr/bin/qmake\",\"isVCPKG\":false}],\"q\
+  t-core.welcomePage.rssCache.https://www.qt.io/blog/rss.xml\":{\"text\":\"<?xml
+  version=\\\"1.0\\\" encoding=\\\"UTF-8\\\"?>\\r\\n<rss
+  xmlns:content=\\\"http://purl.org/rss/1.0/modules/content/\\\"
+  xmlns:dc=\\\"http://purl.org/dc/elements/1.1/\\\"
+  version=\\\"2.0\\\">\\r\\n  <channel>\\r\\n    <title>Qt
+  Blog</title>\\r\\n    <link>https://www.qt.io/blog</link>\\r\\n    <descripti\
+  on>Explore the Qt Blog for the latest insights on e.g. Qt Creator, your go-to
+  source for cross-platform development tips and
+  updates.</description>\\r\\n    <language>en</language>\\r\\n    <pubDate>Tue,
+  29 Sep 2026 15:43:49
+  GMT</pubDate>\\r\\n    <dc:date>2026-09-29T15:43:49Z</dc:date>\\r\\n    <dc:l\
+  anguage>en</dc:language>\\r\\n    <item>\\r\\n      <title>Introducing the
+  Canvas2D Coding Skill for Agentic Development of Embedded Device
+  UIs</title>\\r\\n      <link>https://www.qt.io/blog/introducing-the-canvas2d-\
+  coding-skill-for-agentic-development-of-embedded-device-uis</link>\\r\\n      \
+  <description>&lt;div class=\\\"hs-featured-image-wrapper\\\"&gt; \\r\\n &lt;a
+  href=\\\"https://www.qt.io/blog/introducing-the-canvas2d-coding-skill-for-age\
+  ntic-development-of-embedded-device-uis?hsLang=en\\\" title=\\\"\\\"
+  class=\\\"hs-featured-image-link\\\"&gt; &lt;img
+  src=\\\"https://www.qt.io/hubfs/Canvas2D%20Oscillograph.png\\\"
+  alt=\\\"Introducing the Canvas2D Coding Skill for Agentic Development of
+  Embedded Device UIs\\\" class=\\\"hs-featured-image\\\" style=\\\"width:auto
+  !important; max-width:50%; float:left; margin:0 15px 15px 0;\\\"&gt;
+  &lt;/a&gt; \\r\\n&lt;/div&gt; \\r\\n&lt;h2&gt;The Challenge: Getting AI Agents
+  to Draw Correct Canvas2D&lt;/h2&gt; \\r\\n&lt;p&gt;&lt;br&gt;Qt 6.12
+  introduces &lt;a
+  href=\\\"https://www.qt.io/blog/canvas2d-new-qml-canvas-element-using-qt-canv\
+  as-painter?hsLang=en\\\"&gt;Qt Canvas2D&lt;/a&gt;. Its API echoes the HTML5
+  canvas and the older Qt Quick Canvas element, both of which developers and AI
+  models have seen many times in training
+  data.&lt;/p&gt;</description>\\r\\n      <content:encoded>&lt;div
+  class=\\\"hs-featured-image-wrapper\\\"&gt; \\r\\n &lt;a
+  href=\\\"https://www.qt.io/blog/introducing-the-canvas2d-coding-skill-for-age\
+  ntic-development-of-embedded-device-uis?hsLang=en\\\" title=\\\"\\\"
+  class=\\\"hs-featured-image-link\\\"&gt; &lt;img
+  src=\\\"https://www.qt.io/hubfs/Canvas2D%20Oscillograph.png\\\"
+  alt=\\\"Introducing the Canvas2D Coding Skill for Agentic Development of
+  Embedded Device UIs\\\" class=\\\"hs-featured-image\\\" style=\\\"width:auto
+  !important; max-width:50%; float:left; margin:0 15px 15px 0;\\\"&gt;
+  &lt;/a&gt; \\r\\n&lt;/div&gt; \\r\\n&lt;h2&gt;The Challenge: Getting AI Agents
+  to Draw Correct Canvas2D&lt;/h2&gt; \\r\\n&lt;p&gt;&lt;br&gt;Qt 6.12
+  introduces &lt;a
+  href=\\\"https://www.qt.io/blog/canvas2d-new-qml-canvas-element-using-qt-canv\
+  as-painter?hsLang=en\\\"&gt;Qt Canvas2D&lt;/a&gt;. Its API echoes the HTML5
+  canvas and the older Qt Quick Canvas element, both of which developers and AI
+  models have seen many times in training data.&lt;/p&gt;  \\r\\n&lt;img
+  src=\\\"https://track-eu1.hubspot.com/__ptq.gif?a=149513&amp;amp;k=14&amp;amp\
+  ;r=https%3A%2F%2Fwww.qt.io%2Fblog%2Fintroducing-the-canvas2d-coding-skill-for\
+  -agentic-development-of-embedded-device-uis&amp;amp;bu=https%253A%252F%252Fww\
+  w.qt.io%252Fblog&amp;amp;bvt=rss\\\" alt=\\\"\\\" width=\\\"1\\\"
+  height=\\\"1\\\"
+  style=\\\"min-height:1px!important;width:1px!important;border-width:0!importa\
+  nt;margin-top:0!important;margin-bottom:0!important;margin-right:0!important;\
+  margin-left:0!important;padding-top:0!important;padding-bottom:0!important;pa\
+  dding-right:0!important;padding-left:0!important;
+  \\\"&gt;</content:encoded>\\r\\n      <category>Biz
+  Circuit</category>\\r\\n      <category>Dev
+  Loop</category>\\r\\n      <category>Hot
+  Topic</category>\\r\\n      <category>AI</category>\\r\\n      <category>Agen\
+  tic Development</category>\\r\\n      <category>Claude
+  Code</category>\\r\\n      <category>Canvas2D</category>\\r\\n      <pubDate>\
+  Tue, 29 Sep 2026 13:06:27
+  GMT</pubDate>\\r\\n      <author>peter.schneider@qt.io (Peter
+  Schneider)</author>\\r\\n      <guid>https://www.qt.io/blog/introducing-the-c\
+  anvas2d-coding-skill-for-agentic-development-of-embedded-device-uis</guid>\\r\
+  \\n      <dc:date>2026-09-29T13:06:27Z</dc:date>\\r\\n    </item>\\r\\n    <i\
+  tem>\\r\\n      <title>Qt WebEngine Separate
+  Release</title>\\r\\n      <link>https://www.qt.io/blog/qt-webengine-will-rel\
+  ease-separate</link>\\r\\n      <description>&lt;div
+  class=\\\"hs-featured-image-wrapper\\\"&gt; \\r\\n &lt;a
+  href=\\\"https://www.qt.io/blog/qt-webengine-will-release-separate?hsLang=en\\\
+  \" title=\\\"\\\" class=\\\"hs-featured-image-link\\\"&gt; &lt;img
+  src=\\\"https://www.qt.io/hubfs/close%20up%20of%20businessman%20hand%20showin\
+  g%20texture%20the%20world%20with%20digital%20social%20media%20network%20diagr\
+  am%20concept%20Elements%20of%20this%20image%20furnished%20by%20NASA.jpeg\\\"
+  alt=\\\"Qt WebEngine Separate Release\\\" class=\\\"hs-featured-image\\\"
+  style=\\\"width:auto !important; max-width:50%; float:left; margin:0 15px 15px
+  0;\\\"&gt; &lt;/a&gt; \\r\\n&lt;/div&gt; \\r\\n&lt;p&gt;With the upcoming Qt
+  6.12.0 release, there will be no Qt WebEngine or Qt Pdf 6.12.0 binaries, and
+  no webengine backend for Qt
+  WebView&lt;/p&gt;</description>\\r\\n      <content:encoded>&lt;div
+  class=\\\"hs-featured-image-wrapper\\\"&gt; \\r\\n &lt;a
+  href=\\\"https://www.qt.io/blog/qt-webengine-will-release-separate?hsLang=en\\\
+  \" title=\\\"\\\" class=\\\"hs-featured-image-link\\\"&gt; &lt;img
+  src=\\\"https://www.qt.io/hubfs/close%20up%20of%20businessman%20hand%20showin\
+  g%20texture%20the%20world%20with%20digital%20social%20media%20network%20diagr\
+  am%20concept%20Elements%20of%20this%20image%20furnished%20by%20NASA.jpeg\\\"
+  alt=\\\"Qt WebEngine Separate Release\\\" class=\\\"hs-featured-image\\\"
+  style=\\\"width:auto !important; max-width:50%; float:left; margin:0 15px 15px
+  0;\\\"&gt; &lt;/a&gt; \\r\\n&lt;/div&gt; \\r\\n&lt;p&gt;With the upcoming Qt
+  6.12.0 release, there will be no Qt WebEngine or Qt Pdf 6.12.0 binaries, and
+  no webengine backend for Qt WebView&lt;/p&gt;  \\r\\n&lt;img
+  src=\\\"https://track-eu1.hubspot.com/__ptq.gif?a=149513&amp;amp;k=14&amp;amp\
+  ;r=https%3A%2F%2Fwww.qt.io%2Fblog%2Fqt-webengine-will-release-separate&amp;am\
+  p;bu=https%253A%252F%252Fwww.qt.io%252Fblog&amp;amp;bvt=rss\\\" alt=\\\"\\\"
+  width=\\\"1\\\" height=\\\"1\\\"
+  style=\\\"min-height:1px!important;width:1px!important;border-width:0!importa\
+  nt;margin-top:0!important;margin-bottom:0!important;margin-right:0!important;\
+  margin-left:0!important;padding-top:0!important;padding-bottom:0!important;pa\
+  dding-right:0!important;padding-left:0!important;
+  \\\"&gt;</content:encoded>\\r\\n      <category>Qt
+  WebEngine</category>\\r\\n      <pubDate>Thu, 24 Sep 2026 13:39:13
+  GMT</pubDate>\\r\\n      <author>allan.jensen@qt.io (Allan Sandfeld
+  Jensen)</author>\\r\\n      <guid>https://www.qt.io/blog/qt-webengine-will-re\
+  lease-separate</guid>\\r\\n      <dc:date>2026-09-24T13:39:13Z</dc:date>\\r\\\
+  n    </item>\\r\\n    <item>\\r\\n      <title>Qt Creator 20.0.2
+  released</title>\\r\\n      <link>https://www.qt.io/blog/qt-creator-20.0.2-re\
+  leased</link>\\r\\n      <description>&lt;h5&gt;We are happy to announce the
+  release of Qt Creator 20.0.2!&lt;/h5&gt; \\r\\n&lt;p&gt;&lt;span&gt;The
+  release fixes issues with the recent releases of the Android command line
+  tools, and updates Qt Creator for changes in Xcode 27, the iOS Simulator, and
+  Qt
+  6.12.0.&lt;/span&gt;&lt;/p&gt;</description>\\r\\n      <content:encoded>&lt;\
+  h5&gt;We are happy to announce the release of Qt Creator 20.0.2!&lt;/h5&gt;
+  \\r\\n&lt;p&gt;&lt;span&gt;The release fixes issues with the recent releases
+  of the Android command line tools, and updates Qt Creator for changes in Xcode
+  27, the iOS Simulator, and Qt 6.12.0.&lt;/span&gt;&lt;/p&gt;  \\r\\n&lt;img
+  src=\\\"https://track-eu1.hubspot.com/__ptq.gif?a=149513&amp;amp;k=14&amp;amp\
+  ;r=https%3A%2F%2Fwww.qt.io%2Fblog%2Fqt-creator-20.0.2-released&amp;amp;bu=htt\
+  ps%253A%252F%252Fwww.qt.io%252Fblog&amp;amp;bvt=rss\\\" alt=\\\"\\\"
+  width=\\\"1\\\" height=\\\"1\\\"
+  style=\\\"min-height:1px!important;width:1px!important;border-width:0!importa\
+  nt;margin-top:0!important;margin-bottom:0!important;margin-right:0!important;\
+  margin-left:0!important;padding-top:0!important;padding-bottom:0!important;pa\
+  dding-right:0!important;padding-left:0!important;
+  \\\"&gt;</content:encoded>\\r\\n      <category>Biz
+  Circuit</category>\\r\\n      <category>Dev
+  Loop</category>\\r\\n      <category>Qt
+  Creator</category>\\r\\n      <category>Releases</category>\\r\\n      <categ\
+  ory>Biz Circuit &amp; Dev Loop</category>\\r\\n      <pubDate>Wed, 23 Sep 2026
+  13:32:47 GMT</pubDate>\\r\\n      <author>eike.ziller@qt.io (Eike
+  Ziller)</author>\\r\\n      <guid>https://www.qt.io/blog/qt-creator-20.0.2-re\
+  leased</guid>\\r\\n      <dc:date>2026-09-23T13:32:47Z</dc:date>\\r\\n    </i\
+  tem>\\r\\n    <item>\\r\\n      <title>Security advisory: CVE-2026-78253
+  Denial-of-service (stack-exhaustion) vulnerability in
+  QXmlStreamReader::readElementText() impacts
+  Qt</title>\\r\\n      <link>https://www.qt.io/blog/security-advisory-cve-2026\
+  -78253</link>\\r\\n      <description>&lt;p style=\\\"background-color:
+  white;\\\"&gt;A denial-of-service (stack-exhaustion) vulnerability in the
+  QXmlStreamReader::readElementText() function of the XML parsing functionality
+  of Qt Core has been discovered and has been assigned the CVE id
+  CVE-2026-78253.&amp;nbsp;&lt;/p&gt;</description>\\r\\n      <content:encoded\
+  >&lt;p style=\\\"background-color: white;\\\"&gt;A denial-of-service
+  (stack-exhaustion) vulnerability in the QXmlStreamReader::readElementText()
+  function of the XML parsing functionality of Qt Core has been discovered and
+  has been assigned the CVE id
+  CVE-2026-78253.&amp;nbsp;&lt;/p&gt;  \\r\\n&lt;img
+  src=\\\"https://track-eu1.hubspot.com/__ptq.gif?a=149513&amp;amp;k=14&amp;amp\
+  ;r=https%3A%2F%2Fwww.qt.io%2Fblog%2Fsecurity-advisory-cve-2026-78253&amp;amp;\
+  bu=https%253A%252F%252Fwww.qt.io%252Fblog&amp;amp;bvt=rss\\\" alt=\\\"\\\"
+  width=\\\"1\\\" height=\\\"1\\\"
+  style=\\\"min-height:1px!important;width:1px!important;border-width:0!importa\
+  nt;margin-top:0!important;margin-bottom:0!important;margin-right:0!important;\
+  margin-left:0!important;padding-top:0!important;padding-bottom:0!important;pa\
+  dding-right:0!important;padding-left:0!important;
+  \\\"&gt;</content:encoded>\\r\\n      <category>Qt</category>\\r\\n      <cat\
+  egory>Security</category>\\r\\n      <pubDate>Wed, 23 Sep 2026 11:21:28
+  GMT</pubDate>\\r\\n      <guid>https://www.qt.io/blog/security-advisory-cve-2\
+  026-78253</guid>\\r\\n      <dc:date>2026-09-23T11:21:28Z</dc:date>\\r\\n      \
+  <dc:creator>Tero
+  Pelkonen</dc:creator>\\r\\n    </item>\\r\\n    <item>\\r\\n      <title>Canv\
+  as2D: WatchUI
+  Demo</title>\\r\\n      <link>https://www.qt.io/blog/canvas2d-watchui-demo</l\
+  ink>\\r\\n      <description>&lt;div
+  class=\\\"hs-featured-image-wrapper\\\"&gt; \\r\\n &lt;a
+  href=\\\"https://www.qt.io/blog/canvas2d-watchui-demo?hsLang=en\\\"
+  title=\\\"\\\" class=\\\"hs-featured-image-link\\\"&gt; &lt;img
+  src=\\\"https://www.qt.io/hubfs/QtFramework-2DGraphics-Blog-Canvas2D-WatchUI-\
+  FeaturedImage-1200x628.webp\\\" alt=\\\"WatchUI demo screenshot\\\"
+  class=\\\"hs-featured-image\\\" style=\\\"width:auto !important;
+  max-width:50%; float:left; margin:0 15px 15px 0;\\\"&gt; &lt;/a&gt;
+  \\r\\n&lt;/div&gt; \\r\\n&lt;p&gt;In the &lt;a
+  href=\\\"https://www.qt.io/blog/canvas2d-new-qml-canvas-element-using-qt-canv\
+  as-painter?hsLang=en\\\"&gt;previous blog post&lt;/a&gt; I introduced &lt;a
+  href=\\\"https://doc-snapshots.qt.io/qt6-dev/qtcanvas2d-qmlmodule.html\\\"&gt\
+  ;Canvas2D&lt;/a&gt;, the new QML item in Qt 6.12 that lets you paint with
+  JavaScript using the GPU through Qt Canvas Painter. That post was about the
+  API: what it is, how it compares to &lt;a
+  href=\\\"https://doc.qt.io/qt-6/qml-qtquick-canvas.html\\\"&gt;Qt Quick
+  Canvas&lt;/a&gt; and to the &lt;a
+  href=\\\"https://doc-snapshots.qt.io/qt6-dev/qcanvaspainter.html\\\"&gt;QCanv\
+  asPainter C++ API&lt;/a&gt;, and how fast it is. But that post might have left
+  someone wondering what a real UI built with it could actually look
+  like.&lt;br&gt;&lt;br&gt;So, while testing Canvas2D (and QQEM) in preparation
+  for the Qt 6.12.0 release, I spent a few days building a demo application to
+  give some ideas. &lt;span style=\\\"font-weight:
+  bold;\\\"&gt;WatchUI&lt;/span&gt; is a smartwatch demo with six swipeable
+  views, running on a 3D watch model. This is based on the smartwatch demo that
+  was built a while back for the &lt;a
+  href=\\\"https://www.qt.io/blog/qt-6.5-lts-released?hsLang=en\\\"&gt;Qt 6.5
+  release&lt;/a&gt;. But the content of the watch screen has been reimplemented
+  using not just QQEM effects but also Canvas2D. The demo looks like
+  this:&lt;/p&gt;</description>\\r\\n      <content:encoded>&lt;div
+  class=\\\"hs-featured-image-wrapper\\\"&gt; \\r\\n &lt;a
+  href=\\\"https://www.qt.io/blog/canvas2d-watchui-demo?hsLang=en\\\"
+  title=\\\"\\\" class=\\\"hs-featured-image-link\\\"&gt; &lt;img
+  src=\\\"https://www.qt.io/hubfs/QtFramework-2DGraphics-Blog-Canvas2D-WatchUI-\
+  FeaturedImage-1200x628.webp\\\" alt=\\\"WatchUI demo screenshot\\\"
+  class=\\\"hs-featured-image\\\" style=\\\"width:auto !important;
+  max-width:50%; float:left; margin:0 15px 15px 0;\\\"&gt; &lt;/a&gt;
+  \\r\\n&lt;/div&gt; \\r\\n&lt;p&gt;In the &lt;a
+  href=\\\"https://www.qt.io/blog/canvas2d-new-qml-canvas-element-using-qt-canv\
+  as-painter?hsLang=en\\\"&gt;previous blog post&lt;/a&gt; I introduced &lt;a
+  href=\\\"https://doc-snapshots.qt.io/qt6-dev/qtcanvas2d-qmlmodule.html\\\"&gt\
+  ;Canvas2D&lt;/a&gt;, the new QML item in Qt 6.12 that lets you paint with
+  JavaScript using the GPU through Qt Canvas Painter. That post was about the
+  API: what it is, how it compares to &lt;a
+  href=\\\"https://doc.qt.io/qt-6/qml-qtquick-canvas.html\\\"&gt;Qt Quick
+  Canvas&lt;/a&gt; and to the &lt;a
+  href=\\\"https://doc-snapshots.qt.io/qt6-dev/qcanvaspainter.html\\\"&gt;QCanv\
+  asPainter C++ API&lt;/a&gt;, and how fast it is. But that post might have left
+  someone wondering what a real UI built with it could actually look
+  like.&lt;br&gt;&lt;br&gt;So, while testing Canvas2D (and QQEM) in preparation
+  for the Qt 6.12.0 release, I spent a few days building a demo application to
+  give some ideas. &lt;span style=\\\"font-weight:
+  bold;\\\"&gt;WatchUI&lt;/span&gt; is a smartwatch demo with six swipeable
+  views, running on a 3D watch model. This is based on the smartwatch demo that
+  was built a while back for the &lt;a
+  href=\\\"https://www.qt.io/blog/qt-6.5-lts-released?hsLang=en\\\"&gt;Qt 6.5
+  release&lt;/a&gt;. But the content of the watch screen has been reimplemented
+  using not just QQEM effects but also Canvas2D. The demo looks like
+  this:&lt;/p&gt;  \\r\\n&lt;img
+  src=\\\"https://track-eu1.hubspot.com/__ptq.gif?a=149513&amp;amp;k=14&amp;amp\
+  ;r=https%3A%2F%2Fwww.qt.io%2Fblog%2Fcanvas2d-watchui-demo&amp;amp;bu=https%25\
+  3A%252F%252Fwww.qt.io%252Fblog&amp;amp;bvt=rss\\\" alt=\\\"\\\"
+  width=\\\"1\\\" height=\\\"1\\\"
+  style=\\\"min-height:1px!important;width:1px!important;border-width:0!importa\
+  nt;margin-top:0!important;margin-bottom:0!important;margin-right:0!important;\
+  margin-left:0!important;padding-top:0!important;padding-bottom:0!important;pa\
+  dding-right:0!important;padding-left:0!important;
+  \\\"&gt;</content:encoded>\\r\\n      <category>Qt
+  Quick</category>\\r\\n      <category>Dev
+  Loop</category>\\r\\n      <category>Effect
+  Maker</category>\\r\\n      <category>Canvas
+  Painter</category>\\r\\n      <category>Canvas2D</category>\\r\\n      <pubDa\
+  te>Wed, 23 Sep 2026 10:31:29
+  GMT</pubDate>\\r\\n      <author>kaj.gronholm@qtcompany.onmicrosoft.com (Kaj
+  Grönholm)</author>\\r\\n      <guid>https://www.qt.io/blog/canvas2d-watchui-d\
+  emo</guid>\\r\\n      <dc:date>2026-09-23T10:31:29Z</dc:date>\\r\\n    </item>\
+  \\r\\n    <item>\\r\\n      <title>Qt Bridge for Rust 0.3 Beta: CXX-Qt
+  Compatibility and
+  Soundness</title>\\r\\n      <link>https://www.qt.io/blog/qt-bridge-for-rust-\
+  0.3-cxx-qt-compatibility-and-soundness</link>\\r\\n      <description>&lt;div
+  class=\\\"hs-featured-image-wrapper\\\"&gt; \\r\\n &lt;a
+  href=\\\"https://www.qt.io/blog/qt-bridge-for-rust-0.3-cxx-qt-compatibility-a\
+  nd-soundness?hsLang=en\\\" title=\\\"\\\"
+  class=\\\"hs-featured-image-link\\\"&gt; &lt;img
+  src=\\\"https://www.qt.io/hubfs/QtBridges-RustUIFramework-FeaturedImage-1200x\
+  628.webp\\\" alt=\\\"Qt Bridge for Rust 0.3 Beta: CXX-Qt Compatibility and
+  Soundness\\\" class=\\\"hs-featured-image\\\" style=\\\"width:auto !important;
+  max-width:50%; float:left; margin:0 15px 15px 0;\\\"&gt; &lt;/a&gt;
+  \\r\\n&lt;/div&gt; \\r\\n&lt;p&gt;&lt;span&gt;As part of the on-going
+  development of &lt;a
+  href=\\\"https://www.qt.io/development/qt-bridges?hsLang=en\\\"&gt;Qt
+  Bridges&lt;/a&gt;, we are out with a new beta version of Qt Bridge for Rust,
+  with a focus on &lt;a
+  href=\\\"https://github.com/KDAB/cxx-qt\\\"&gt;CXX-Qt&lt;/a&gt; compatibility
+  and soundness. The API surface has changed in only a handful of places
+  compared to 0.2. Where it did change, it is mostly because we removed any API
+  we could not make
+  sound.&lt;/span&gt;&lt;/p&gt;</description>\\r\\n      <content:encoded>&lt;d\
+  iv class=\\\"hs-featured-image-wrapper\\\"&gt; \\r\\n &lt;a
+  href=\\\"https://www.qt.io/blog/qt-bridge-for-rust-0.3-cxx-qt-compatibility-a\
+  nd-soundness?hsLang=en\\\" title=\\\"\\\"
+  class=\\\"hs-featured-image-link\\\"&gt; &lt;img
+  src=\\\"https://www.qt.io/hubfs/QtBridges-RustUIFramework-FeaturedImage-1200x\
+  628.webp\\\" alt=\\\"Qt Bridge for Rust 0.3 Beta: CXX-Qt Compatibility and
+  Soundness\\\" class=\\\"hs-featured-image\\\" style=\\\"width:auto !important;
+  max-width:50%; float:left; margin:0 15px 15px 0;\\\"&gt; &lt;/a&gt;
+  \\r\\n&lt;/div&gt; \\r\\n&lt;p&gt;&lt;span&gt;As part of the on-going
+  development of &lt;a
+  href=\\\"https://www.qt.io/development/qt-bridges?hsLang=en\\\"&gt;Qt
+  Bridges&lt;/a&gt;, we are out with a new beta version of Qt Bridge for Rust,
+  with a focus on &lt;a
+  href=\\\"https://github.com/KDAB/cxx-qt\\\"&gt;CXX-Qt&lt;/a&gt; compatibility
+  and soundness. The API surface has changed in only a handful of places
+  compared to 0.2. Where it did change, it is mostly because we removed any API
+  we could not make sound.&lt;/span&gt;&lt;/p&gt;  \\r\\n&lt;img
+  src=\\\"https://track-eu1.hubspot.com/__ptq.gif?a=149513&amp;amp;k=14&amp;amp\
+  ;r=https%3A%2F%2Fwww.qt.io%2Fblog%2Fqt-bridge-for-rust-0.3-cxx-qt-compatibili\
+  ty-and-soundness&amp;amp;bu=https%253A%252F%252Fwww.qt.io%252Fblog&amp;amp;bv\
+  t=rss\\\" alt=\\\"\\\" width=\\\"1\\\" height=\\\"1\\\"
+  style=\\\"min-height:1px!important;width:1px!important;border-width:0!importa\
+  nt;margin-top:0!important;margin-bottom:0!important;margin-right:0!important;\
+  margin-left:0!important;padding-top:0!important;padding-bottom:0!important;pa\
+  dding-right:0!important;padding-left:0!important;
+  \\\"&gt;</content:encoded>\\r\\n      <category>Development</category>\\r\\n      \
+  <category>Dev
+  Loop</category>\\r\\n      <category>Windows</category>\\r\\n      <category>\
+  Linux</category>\\r\\n      <category>macOS</category>\\r\\n      <category>Qt
+  Bridges</category>\\r\\n      <category>Rust</category>\\r\\n      <pubDate>W\
+  ed, 23 Sep 2026 10:22:34
+  GMT</pubDate>\\r\\n      <author>matthias.rauter@qt.io (Matthias
+  Rauter)</author>\\r\\n      <guid>https://www.qt.io/blog/qt-bridge-for-rust-0\
+  .3-cxx-qt-compatibility-and-soundness</guid>\\r\\n      <dc:date>2026-09-23T1\
+  0:22:34Z</dc:date>\\r\\n    </item>\\r\\n    <item>\\r\\n      <title>Hot
+  Reload in Qt
+  6.12</title>\\r\\n      <link>https://www.qt.io/blog/hot-reload-in-qt-6.12</l\
+  ink>\\r\\n      <description>&lt;div
+  class=\\\"hs-featured-image-wrapper\\\"&gt; \\r\\n &lt;a
+  href=\\\"https://www.qt.io/blog/hot-reload-in-qt-6.12?hsLang=en\\\"
+  title=\\\"\\\" class=\\\"hs-featured-image-link\\\"&gt; &lt;img
+  src=\\\"https://www.qt.io/hubfs/featured-c.png\\\" alt=\\\"A QML editor and,
+  overlapping it, the running application it edits\\\"
+  class=\\\"hs-featured-image\\\" style=\\\"width:auto !important;
+  max-width:50%; float:left; margin:0 15px 15px 0;\\\"&gt; &lt;/a&gt;
+  \\r\\n&lt;/div&gt; \\r\\n&lt;h2&gt;QML Preview&lt;/h2&gt; \\r\\n&lt;p&gt;We've
+  had a thing called \\\"QML Preview\\\" for a number of years now. You can be
+  forgiven for not having noticed. It's well hidden deep in the guts of Qt
+  Design Studio where it's quietly doing what it does: it runs your design
+  through the &lt;code style=\\\"background: rgba(27,31,35,0.06); border-radius:
+  3px; padding: 2px 5px; font-family: Menlo,Consolas,'DejaVu Sans
+  Mono',monospace; font-size: 0.92em;\\\"&gt;qml&lt;/code&gt; tool and gets
+  notified when you change some file. Then it re-loads the currently visible
+  scene, without re-starting the process, making your changes visible. This way
+  you get faster turnaround when prototyping different
+  designs.&lt;/p&gt;</description>\\r\\n      <content:encoded>&lt;div
+  class=\\\"hs-featured-image-wrapper\\\"&gt; \\r\\n &lt;a
+  href=\\\"https://www.qt.io/blog/hot-reload-in-qt-6.12?hsLang=en\\\"
+  title=\\\"\\\" class=\\\"hs-featured-image-link\\\"&gt; &lt;img
+  src=\\\"https://www.qt.io/hubfs/featured-c.png\\\" alt=\\\"A QML editor and,
+  overlapping it, the running application it edits\\\"
+  class=\\\"hs-featured-image\\\" style=\\\"width:auto !important;
+  max-width:50%; float:left; margin:0 15px 15px 0;\\\"&gt; &lt;/a&gt;
+  \\r\\n&lt;/div&gt; \\r\\n&lt;h2&gt;QML Preview&lt;/h2&gt; \\r\\n&lt;p&gt;We've
+  had a thing called \\\"QML Preview\\\" for a number of years now. You can be
+  forgiven for not having noticed. It's well hidden deep in the guts of Qt
+  Design Studio where it's quietly doing what it does: it runs your design
+  through the &lt;code style=\\\"background: rgba(27,31,35,0.06); border-radius:
+  3px; padding: 2px 5px; font-family: Menlo,Consolas,'DejaVu Sans
+  Mono',monospace; font-size: 0.92em;\\\"&gt;qml&lt;/code&gt; tool and gets
+  notified when you change some file. Then it re-loads the currently visible
+  scene, without re-starting the process, making your changes visible. This way
+  you get faster turnaround when prototyping different
+  designs.&lt;/p&gt;  \\r\\n&lt;img
+  src=\\\"https://track-eu1.hubspot.com/__ptq.gif?a=149513&amp;amp;k=14&amp;amp\
+  ;r=https%3A%2F%2Fwww.qt.io%2Fblog%2Fhot-reload-in-qt-6.12&amp;amp;bu=https%25\
+  3A%252F%252Fwww.qt.io%252Fblog&amp;amp;bvt=rss\\\" alt=\\\"\\\"
+  width=\\\"1\\\" height=\\\"1\\\"
+  style=\\\"min-height:1px!important;width:1px!important;border-width:0!importa\
+  nt;margin-top:0!important;margin-bottom:0!important;margin-right:0!important;\
+  margin-left:0!important;padding-top:0!important;padding-bottom:0!important;pa\
+  dding-right:0!important;padding-left:0!important;
+  \\\"&gt;</content:encoded>\\r\\n      <category>QML</category>\\r\\n      <ca\
+  tegory>Qt QML</category>\\r\\n      <category>QML
+  Live</category>\\r\\n      <category>QML
+  Tooling</category>\\r\\n      <pubDate>Wed, 23 Sep 2026 08:31:01
+  GMT</pubDate>\\r\\n      <author>ulf.hermann@qt.io (Ulf
+  Hermann)</author>\\r\\n      <guid>https://www.qt.io/blog/hot-reload-in-qt-6.\
+  12</guid>\\r\\n      <dc:date>2026-09-23T08:31:01Z</dc:date>\\r\\n    </item>\
+  \\r\\n    <item>\\r\\n      <title>Security advisory: CVE-2026-79616
+  Out-of-bounds read vulnerability in Context2D.path and PathSvg.path properties
+  impacts Qt
+  Quick</title>\\r\\n      <link>https://www.qt.io/blog/security-advisory-cve-2\
+  026-79616</link>\\r\\n      <description>&lt;p style=\\\"background-color:
+  white;\\\"&gt;Out-of-bounds read vulnerability in the Qt Quick Context2D.path
+  and PathSvg.path properties of the QQuickSvgParser component has been
+  discovered and has been assigned the CVE id
+  CVE-2026-79616.&amp;nbsp;&lt;/p&gt;</description>\\r\\n      <content:encoded\
+  >&lt;p style=\\\"background-color: white;\\\"&gt;Out-of-bounds read
+  vulnerability in the Qt Quick Context2D.path and PathSvg.path properties of
+  the QQuickSvgParser component has been discovered and has been assigned the
+  CVE id CVE-2026-79616.&amp;nbsp;&lt;/p&gt;  \\r\\n&lt;img
+  src=\\\"https://track-eu1.hubspot.com/__ptq.gif?a=149513&amp;amp;k=14&amp;amp\
+  ;r=https%3A%2F%2Fwww.qt.io%2Fblog%2Fsecurity-advisory-cve-2026-79616&amp;amp;\
+  bu=https%253A%252F%252Fwww.qt.io%252Fblog&amp;amp;bvt=rss\\\" alt=\\\"\\\"
+  width=\\\"1\\\" height=\\\"1\\\"
+  style=\\\"min-height:1px!important;width:1px!important;border-width:0!importa\
+  nt;margin-top:0!important;margin-bottom:0!important;margin-right:0!important;\
+  margin-left:0!important;padding-top:0!important;padding-bottom:0!important;pa\
+  dding-right:0!important;padding-left:0!important;
+  \\\"&gt;</content:encoded>\\r\\n      <category>Qt</category>\\r\\n      <cat\
+  egory>Security</category>\\r\\n      <pubDate>Wed, 23 Sep 2026 07:54:55
+  GMT</pubDate>\\r\\n      <guid>https://www.qt.io/blog/security-advisory-cve-2\
+  026-79616</guid>\\r\\n      <dc:date>2026-09-23T07:54:55Z</dc:date>\\r\\n      \
+  <dc:creator>Tero
+  Pelkonen</dc:creator>\\r\\n    </item>\\r\\n    <item>\\r\\n      <title>Canv\
+  as2D: New QML canvas element using Qt Canvas
+  Painter</title>\\r\\n      <link>https://www.qt.io/blog/canvas2d-new-qml-canv\
+  as-element-using-qt-canvas-painter</link>\\r\\n      <description>&lt;div
+  class=\\\"hs-featured-image-wrapper\\\"&gt; \\r\\n &lt;a
+  href=\\\"https://www.qt.io/blog/canvas2d-new-qml-canvas-element-using-qt-canv\
+  as-painter?hsLang=en\\\" title=\\\"\\\"
+  class=\\\"hs-featured-image-link\\\"&gt; &lt;img
+  src=\\\"https://www.qt.io/hubfs/QtFramework-2DGraphics-Blog-Canvas2D-Featured\
+  Image-1200x628.png\\\" alt=\\\"Qt Quick Canvas2D\\\"
+  class=\\\"hs-featured-image\\\" style=\\\"width:auto !important;
+  max-width:50%; float:left; margin:0 15px 15px 0;\\\"&gt; &lt;/a&gt;
+  \\r\\n&lt;/div&gt; \\r\\n&lt;p&gt;In the &lt;a
+  href=\\\"https://www.qt.io/blog/2d-rendering-introducing-qt-canvas-painter?hs\
+  Lang=en\\\"&gt;earlier blog posts &lt;/a&gt;about Qt Canvas Painter we have
+  looked at &lt;a
+  href=\\\"https://www.qt.io/blog/2d-rendering-introducing-qt-canvas-painter?hs\
+  Lang=en\\\"&gt;what it is&lt;/a&gt;, the &lt;a
+  href=\\\"https://www.qt.io/blog/new-canvas-rendering-features-in-qt?hsLang=en\
+  \\\"&gt;new rendering features&lt;/a&gt; it brings, &lt;a
+  href=\\\"https://www.qt.io/blog/accelerated-2d-canvas-benchmarks?hsLang=en\\\
+  \"&gt;how fast it is&lt;/a&gt; compared to QPainter, and &lt;a
+  href=\\\"https://www.qt.io/blog/qt-canvas-painter-accelerated-performance-usi\
+  ng-paths?hsLang=en\\\"&gt;how path caching&lt;/a&gt; makes even a million line
+  segments render smoothly. All of those earlier blog posts used the
+  QCanvasPainter C++ API. At the end of the path caching post I teased that a
+  QML element was coming, and it is here now: &lt;a
+  href=\\\"https://doc-snapshots.qt.io/qt6-dev/qtcanvas2d-qmlmodule.html\\\"&gt\
+  ;Canvas2D&lt;/a&gt;, available in Qt
+  6.12.&lt;/p&gt;</description>\\r\\n      <content:encoded>&lt;div
+  class=\\\"hs-featured-image-wrapper\\\"&gt; \\r\\n &lt;a
+  href=\\\"https://www.qt.io/blog/canvas2d-new-qml-canvas-element-using-qt-canv\
+  as-painter?hsLang=en\\\" title=\\\"\\\"
+  class=\\\"hs-featured-image-link\\\"&gt; &lt;img
+  src=\\\"https://www.qt.io/hubfs/QtFramework-2DGraphics-Blog-Canvas2D-Featured\
+  Image-1200x628.png\\\" alt=\\\"Qt Quick Canvas2D\\\"
+  class=\\\"hs-featured-image\\\" style=\\\"width:auto !important;
+  max-width:50%; float:left; margin:0 15px 15px 0;\\\"&gt; &lt;/a&gt;
+  \\r\\n&lt;/div&gt; \\r\\n&lt;p&gt;In the &lt;a
+  href=\\\"https://www.qt.io/blog/2d-rendering-introducing-qt-canvas-painter?hs\
+  Lang=en\\\"&gt;earlier blog posts &lt;/a&gt;about Qt Canvas Painter we have
+  looked at &lt;a
+  href=\\\"https://www.qt.io/blog/2d-rendering-introducing-qt-canvas-painter?hs\
+  Lang=en\\\"&gt;what it is&lt;/a&gt;, the &lt;a
+  href=\\\"https://www.qt.io/blog/new-canvas-rendering-features-in-qt?hsLang=en\
+  \\\"&gt;new rendering features&lt;/a&gt; it brings, &lt;a
+  href=\\\"https://www.qt.io/blog/accelerated-2d-canvas-benchmarks?hsLang=en\\\
+  \"&gt;how fast it is&lt;/a&gt; compared to QPainter, and &lt;a
+  href=\\\"https://www.qt.io/blog/qt-canvas-painter-accelerated-performance-usi\
+  ng-paths?hsLang=en\\\"&gt;how path caching&lt;/a&gt; makes even a million line
+  segments render smoothly. All of those earlier blog posts used the
+  QCanvasPainter C++ API. At the end of the path caching post I teased that a
+  QML element was coming, and it is here now: &lt;a
+  href=\\\"https://doc-snapshots.qt.io/qt6-dev/qtcanvas2d-qmlmodule.html\\\"&gt\
+  ;Canvas2D&lt;/a&gt;, available in Qt 6.12.&lt;/p&gt;  \\r\\n&lt;img
+  src=\\\"https://track-eu1.hubspot.com/__ptq.gif?a=149513&amp;amp;k=14&amp;amp\
+  ;r=https%3A%2F%2Fwww.qt.io%2Fblog%2Fcanvas2d-new-qml-canvas-element-using-qt-\
+  canvas-painter&amp;amp;bu=https%253A%252F%252Fwww.qt.io%252Fblog&amp;amp;bvt=\
+  rss\\\" alt=\\\"\\\" width=\\\"1\\\" height=\\\"1\\\"
+  style=\\\"min-height:1px!important;width:1px!important;border-width:0!importa\
+  nt;margin-top:0!important;margin-bottom:0!important;margin-right:0!important;\
+  margin-left:0!important;padding-top:0!important;padding-bottom:0!important;pa\
+  dding-right:0!important;padding-left:0!important;
+  \\\"&gt;</content:encoded>\\r\\n      <category>Qt
+  Quick</category>\\r\\n      <category>Graphics</category>\\r\\n      <categor\
+  y>Dev Loop</category>\\r\\n      <category>Canvas
+  Painter</category>\\r\\n      <category>Canvas2D</category>\\r\\n      <pubDa\
+  te>Fri, 18 Sep 2026 08:12:15
+  GMT</pubDate>\\r\\n      <author>kaj.gronholm@qtcompany.onmicrosoft.com (Kaj
+  Grönholm)</author>\\r\\n      <guid>https://www.qt.io/blog/canvas2d-new-qml-c\
+  anvas-element-using-qt-canvas-painter</guid>\\r\\n      <dc:date>2026-09-18T0\
+  8:12:15Z</dc:date>\\r\\n    </item>\\r\\n    <item>\\r\\n      <title>A
+  Cross-Platform C# UI Framework via Qt’s Bridging
+  Technology</title>\\r\\n      <link>https://www.qt.io/blog/csharp-ui-framewor\
+  k-via-bridging-technology</link>\\r\\n      <description>&lt;div
+  class=\\\"hs-featured-image-wrapper\\\"&gt; \\r\\n &lt;a
+  href=\\\"https://www.qt.io/blog/csharp-ui-framework-via-bridging-technology?h\
+  sLang=en\\\" title=\\\"\\\" class=\\\"hs-featured-image-link\\\"&gt; &lt;img
+  src=\\\"https://www.qt.io/hubfs/QtBridges-CsharpUIFramework-FeaturedImage-120\
+  0x628.webp\\\" alt=\\\"Simple illustration on how Qt Bridges enables QML
+  frontends for C# backends\\\" class=\\\"hs-featured-image\\\"
+  style=\\\"width:auto !important; max-width:50%; float:left; margin:0 15px 15px
+  0;\\\"&gt; &lt;/a&gt; \\r\\n&lt;/div&gt; \\r\\n&lt;p&gt;Every C# UI framework
+  comes with a familiar pattern: Windows-first, Linux absent, roadmap uncertain.
+  WPF stalled, MAUI skipped Linux, WinUI 3 stays Windows-native. At the same
+  time, demand for embedded Linux grows and C# teams feel the lack of good UI
+  alternatives for C# on Linux. Qt Bridges, a bridging technology in public beta
+  for C#, provides access to a UI framework that allows preserving your existing
+  C# codebase while utilizing Qt Quick’s feature-rich UI libraries and APIs,
+  hardware acceleration, and cross-platform
+  capability.&lt;/p&gt;</description>\\r\\n      <content:encoded>&lt;div
+  class=\\\"hs-featured-image-wrapper\\\"&gt; \\r\\n &lt;a
+  href=\\\"https://www.qt.io/blog/csharp-ui-framework-via-bridging-technology?h\
+  sLang=en\\\" title=\\\"\\\" class=\\\"hs-featured-image-link\\\"&gt; &lt;img
+  src=\\\"https://www.qt.io/hubfs/QtBridges-CsharpUIFramework-FeaturedImage-120\
+  0x628.webp\\\" alt=\\\"Simple illustration on how Qt Bridges enables QML
+  frontends for C# backends\\\" class=\\\"hs-featured-image\\\"
+  style=\\\"width:auto !important; max-width:50%; float:left; margin:0 15px 15px
+  0;\\\"&gt; &lt;/a&gt; \\r\\n&lt;/div&gt; \\r\\n&lt;p&gt;Every C# UI framework
+  comes with a familiar pattern: Windows-first, Linux absent, roadmap uncertain.
+  WPF stalled, MAUI skipped Linux, WinUI 3 stays Windows-native. At the same
+  time, demand for embedded Linux grows and C# teams feel the lack of good UI
+  alternatives for C# on Linux. Qt Bridges, a bridging technology in public beta
+  for C#, provides access to a UI framework that allows preserving your existing
+  C# codebase while utilizing Qt Quick’s feature-rich UI libraries and APIs,
+  hardware acceleration, and cross-platform capability.&lt;/p&gt;  \\r\\n&lt;img
+  src=\\\"https://track-eu1.hubspot.com/__ptq.gif?a=149513&amp;amp;k=14&amp;amp\
+  ;r=https%3A%2F%2Fwww.qt.io%2Fblog%2Fcsharp-ui-framework-via-bridging-technolo\
+  gy&amp;amp;bu=https%253A%252F%252Fwww.qt.io%252Fblog&amp;amp;bvt=rss\\\"
+  alt=\\\"\\\" width=\\\"1\\\" height=\\\"1\\\"
+  style=\\\"min-height:1px!important;width:1px!important;border-width:0!importa\
+  nt;margin-top:0!important;margin-bottom:0!important;margin-right:0!important;\
+  margin-left:0!important;padding-top:0!important;padding-bottom:0!important;pa\
+  dding-right:0!important;padding-left:0!important;
+  \\\"&gt;</content:encoded>\\r\\n      <category>Qt
+  Quick</category>\\r\\n      <category>Development</category>\\r\\n      <cate\
+  gory>Dev
+  Loop</category>\\r\\n      <category>QML</category>\\r\\n      <category>.NET\
+  </category>\\r\\n      <category>Qt
+  Framework</category>\\r\\n      <category>Qt
+  Bridges</category>\\r\\n      <category>csharp</category>\\r\\n      <pubDate\
+  >Thu, 17 Sep 2026 15:45:00
+  GMT</pubDate>\\r\\n      <author>Cristian.Maureira-Fredes@qt.io (Cristián
+  Maureira-Fredes)</author>\\r\\n      <guid>https://www.qt.io/blog/csharp-ui-f\
+  ramework-via-bridging-technology</guid>\\r\\n      <dc:date>2026-09-17T15:45:\
+  00Z</dc:date>\\r\\n    </item>\\r\\n  </channel>\\r\\n</rss>\\r\\n\",\"timest\
+  amp\":1790720133710},\"qt-core.welcomePage.rssCache.https://www.youtube.com/f\
+  eeds/videos.xml?channel_id=UCsyT1C1M-QoHQREjsixgayQ\":{\"text\":\"<?xml
+  version=\\\"1.0\\\" encoding=\\\"UTF-8\\\"?>\\n<feed
+  xmlns:yt=\\\"http://www.youtube.com/xml/schemas/2015\\\"
+  xmlns:media=\\\"http://search.yahoo.com/mrss/\\\"
+  xmlns=\\\"http://www.w3.org/2005/Atom\\\">\\n <link rel=\\\"self\\\"
+  href=\\\"http://www.youtube.com/feeds/videos.xml?channel_id=UCsyT1C1M-QoHQREj\
+  sixgayQ\\\"/>\\n <id>yt:channel:syT1C1M-QoHQREjsixgayQ</id>\\n
+  <yt:channelId>syT1C1M-QoHQREjsixgayQ</yt:channelId>\\n <title>Qt
+  Group</title>\\n <link rel=\\\"alternate\\\"
+  href=\\\"https://www.youtube.com/channel/UCsyT1C1M-QoHQREjsixgayQ\\\"/>\\n
+  <author>\\n  <name>Qt
+  Group</name>\\n  <uri>https://www.youtube.com/channel/UCsyT1C1M-QoHQREjsixgay\
+  Q</uri>\\n </author>\\n <published>2008-09-26T07:56:46+00:00</published>\\n
+  <entry>\\n  <id>yt:video:DGrsPUqI2XI</id>\\n  <yt:videoId>DGrsPUqI2XI</yt:vid\
+  eoId>\\n  <yt:channelId>UCsyT1C1M-QoHQREjsixgayQ</yt:channelId>\\n  <title>You
+  Have to Patch It for as Long as You Support It</title>\\n  <link
+  rel=\\\"alternate\\\"
+  href=\\\"https://www.youtube.com/shorts/DGrsPUqI2XI\\\"/>\\n  <author>\\n   <\
+  name>Qt
+  Group</name>\\n   <uri>https://www.youtube.com/channel/UCsyT1C1M-QoHQREjsixga\
+  yQ</uri>\\n  </author>\\n  <published>2026-09-28T16:00:25+00:00</published>\\\
+  n  <updated>2026-09-29T06:54:36+00:00</updated>\\n  <media:group>\\n   <media\
+  :title>You Have to Patch It for as Long as You Support
+  It</media:title>\\n   <media:content
+  url=\\\"https://www.youtube.com/v/DGrsPUqI2XI?version=3\\\"
+  type=\\\"application/x-shockwave-flash\\\" width=\\\"640\\\"
+  height=\\\"390\\\"/>\\n   <media:thumbnail
+  url=\\\"https://i1.ytimg.com/vi/DGrsPUqI2XI/hqdefault.jpg\\\"
+  width=\\\"480\\\" height=\\\"360\\\"/>\\n   <media:description>What does
+  lifetime security mean under the EU Cyber Resilience Act? Manufacturers must
+  keep products with digital elements updatable and patchable across the support
+  period, which in industrial and medical systems can run 10 to 20 years. That
+  means investing excess resources into security maintenance through all those
+  years. \\n\\nClick on the related video to hear a full breakdown of what that
+  workload looks like and the options for handling it.\\n\\n#security
+  #maintenance #EUCRA #CyberResilienceAct
+  #productlifecycle</media:description>\\n   <media:community>\\n    <media:sta\
+  rRating count=\\\"4\\\" average=\\\"5.00\\\" min=\\\"1\\\"
+  max=\\\"5\\\"/>\\n    <media:statistics
+  views=\\\"268\\\"/>\\n   </media:community>\\n  </media:group>\\n </entry>\\n
+  <entry>\\n  <id>yt:video:pLktsZ-12ZI</id>\\n  <yt:videoId>pLktsZ-12ZI</yt:vid\
+  eoId>\\n  <yt:channelId>UCsyT1C1M-QoHQREjsixgayQ</yt:channelId>\\n  <title>Wh\
+  at Are Software Dependencies and Why Are They Risky?</title>\\n  <link
+  rel=\\\"alternate\\\"
+  href=\\\"https://www.youtube.com/shorts/pLktsZ-12ZI\\\"/>\\n  <author>\\n   <\
+  name>Qt
+  Group</name>\\n   <uri>https://www.youtube.com/channel/UCsyT1C1M-QoHQREjsixga\
+  yQ</uri>\\n  </author>\\n  <published>2026-09-21T21:00:39+00:00</published>\\\
+  n  <updated>2026-09-26T00:53:35+00:00</updated>\\n  <media:group>\\n   <media\
+  :title>What Are Software Dependencies and Why Are They
+  Risky?</media:title>\\n   <media:content
+  url=\\\"https://www.youtube.com/v/pLktsZ-12ZI?version=3\\\"
+  type=\\\"application/x-shockwave-flash\\\" width=\\\"640\\\"
+  height=\\\"390\\\"/>\\n   <media:thumbnail
+  url=\\\"https://i1.ytimg.com/vi/pLktsZ-12ZI/hqdefault.jpg\\\"
+  width=\\\"480\\\" height=\\\"360\\\"/>\\n   <media:description>What are
+  software dependencies and why are they risky? The components you bring in
+  often come with dependencies to other components, which in turn, each come
+  with their own vulnerabilities, updates, and licenses, and their number grows
+  easier than you think. \\n\\nUnder the EU Cyber Resilience Act, the obligation
+  for what you ship sits with you as the manufacturer. Vulnerabilities, updates,
+  SBOMs, risk analysis, all yours. \\n\\nWatch the related video for a full
+  walkthrough of how dependencies add to your software stack complexity – and
+  what you can do about it.\\n\\n#techstack #dependencies #EUCRA
+  #CyberResilienceAct
+  #cybersecurity</media:description>\\n   <media:community>\\n    <media:starRa\
+  ting count=\\\"4\\\" average=\\\"5.00\\\" min=\\\"1\\\"
+  max=\\\"5\\\"/>\\n    <media:statistics
+  views=\\\"1212\\\"/>\\n   </media:community>\\n  </media:group>\\n </entry>\\n
+  <entry>\\n  <id>yt:video:Ep4gY5WHf00</id>\\n  <yt:videoId>Ep4gY5WHf00</yt:vid\
+  eoId>\\n  <yt:channelId>UCsyT1C1M-QoHQREjsixgayQ</yt:channelId>\\n  <title>How
+  Maintenance Can Ease or Add To Your Cybersecurity Burden — And the Cost of
+  Open Source</title>\\n  <link rel=\\\"alternate\\\"
+  href=\\\"https://www.youtube.com/watch?v=Ep4gY5WHf00\\\"/>\\n  <author>\\n   \
+  <name>Qt
+  Group</name>\\n   <uri>https://www.youtube.com/channel/UCsyT1C1M-QoHQREjsixga\
+  yQ</uri>\\n  </author>\\n  <published>2026-09-21T14:00:32+00:00</published>\\\
+  n  <updated>2026-09-21T14:00:33+00:00</updated>\\n  <media:group>\\n   <media\
+  :title>How Maintenance Can Ease or Add To Your Cybersecurity Burden — And the
+  Cost of Open Source</media:title>\\n   <media:content
+  url=\\\"https://www.youtube.com/v/Ep4gY5WHf00?version=3\\\"
+  type=\\\"application/x-shockwave-flash\\\" width=\\\"640\\\"
+  height=\\\"390\\\"/>\\n   <media:thumbnail
+  url=\\\"https://i2.ytimg.com/vi/Ep4gY5WHf00/hqdefault.jpg\\\"
+  width=\\\"480\\\" height=\\\"360\\\"/>\\n   <media:description>Meeting the
+  strict cybersecurity and regulatory requirements, such as those from the EU
+  Cyber Resilience Act, is practically impossible using only open source
+  software for proprietary products. Further, the burden multiplies with long
+  product lifecycles: it can mean 10 to 20 years of security maintenance,
+  governing third-party dependencies, and manual patching. \\n\\nFailures in
+  cybersecurity can lead to:\\n- Costly rewrites\\n- Reputational damage\\n-
+  Heavy fines\\n- Or even getting shut out of the market entirely.\\n\\nManaging
+  open source is possible, of course, it's just a lot of work. The Qt Community
+  Edition gives you two options: update to a new Minor release every ~6 months,
+  or stay on your current release and manually apply every patch yourself, with
+  delayed access and real exposure in the meantime. Both are doable. Both come
+  with a significant risk and effort which translates to costs.\\n\\nAn easier
+  alternative is Commercial Qt. The Long-Term Support releases (Qt LTS) provide
+  a stable, maintained environment for at least 5 years, lining up with the EU
+  Cyber Resilience Act's (CRA) minimum support period requirement. The LTS
+  cycles overlap, so you can plan your next update in an organized manner. You
+  have immediate access to maintenance and security patches, you get early
+  visibility through the Early Warning List, and for longer lifecycles, there
+  are possibilities to extend the support and maintenance. That's one less
+  regulatory compliance gap to manage yourself.\\n\\nLiability is yours.
+  Luckily, so is the choice.\\n\\n⏱ Timestamps\\n00:00 Why cybersecurity
+  compliance is nearly impossible on open source alone\\n00:35 Long product
+  lifecycles compound the burden\\n01:05 Governing third-party dependencies and
+  patch compatibility\\n01:37 The cost of getting it wrong\\n01:51 Qt Community
+  Edition: two options\\n02:13 Manual patching and the delay risk\\n02:59
+  Commercial Qt LTS: stability with immediate patches\\n03:07 Overlapping 5-year
+  LTS cycles\\n03:21 Qt LTS perks: Early Warning List &amp; premium
+  add-ons\\n03:31 Can you really manage security maintenance on your
+  own?\\n\\nLearn more:
+  https://www.qt.io/development/qt-framework/maintenance-periods\\n\\n#QtLTS
+  #QtCommunityEdition #CyberResilienceAct #CRA #SoftwareMaintenance
+  #Cybersecurity</media:description>\\n   <media:community>\\n    <media:starRa\
+  ting count=\\\"4\\\" average=\\\"5.00\\\" min=\\\"1\\\"
+  max=\\\"5\\\"/>\\n    <media:statistics
+  views=\\\"620\\\"/>\\n   </media:community>\\n  </media:group>\\n </entry>\\n
+  <entry>\\n  <id>yt:video:KNHPovIPgkk</id>\\n  <yt:videoId>KNHPovIPgkk</yt:vid\
+  eoId>\\n  <yt:channelId>UCsyT1C1M-QoHQREjsixgayQ</yt:channelId>\\n  <title>Wh\
+  at's the big Deal with Open Source Security Vulnerabilities?</title>\\n  <link
+  rel=\\\"alternate\\\"
+  href=\\\"https://www.youtube.com/shorts/KNHPovIPgkk\\\"/>\\n  <author>\\n   <\
+  name>Qt
+  Group</name>\\n   <uri>https://www.youtube.com/channel/UCsyT1C1M-QoHQREjsixga\
+  yQ</uri>\\n  </author>\\n  <published>2026-09-21T14:00:17+00:00</published>\\\
+  n  <updated>2026-09-25T17:47:35+00:00</updated>\\n  <media:group>\\n   <media\
+  :title>What's the big Deal with Open Source Security
+  Vulnerabilities?</media:title>\\n   <media:content
+  url=\\\"https://www.youtube.com/v/KNHPovIPgkk?version=3\\\"
+  type=\\\"application/x-shockwave-flash\\\" width=\\\"640\\\"
+  height=\\\"390\\\"/>\\n   <media:thumbnail
+  url=\\\"https://i4.ytimg.com/vi/KNHPovIPgkk/hqdefault.jpg\\\"
+  width=\\\"480\\\" height=\\\"360\\\"/>\\n   <media:description>Under the EU
+  Cyber Resilience Act, the manufacturer placing a product on the EU market is
+  responsible for the security of everything in it, open source components
+  included. Vulnerability monitoring, patches, SBOMs, for as long as you support
+  the product. Doing that yourself across a long lifecycle is possible but
+  expensive.\\n\\nThe related video covers what it actually takes and where the
+  effort can be reduced. Check it out!\\n\\n#opensourcesecurity #EUCRA
+  #CyberResilienceAct #security
+  #maintenance</media:description>\\n   <media:community>\\n    <media:starRati\
+  ng count=\\\"4\\\" average=\\\"5.00\\\" min=\\\"1\\\"
+  max=\\\"5\\\"/>\\n    <media:statistics
+  views=\\\"819\\\"/>\\n   </media:community>\\n  </media:group>\\n </entry>\\n
+  <entry>\\n  <id>yt:video:3Gyc09Qroto</id>\\n  <yt:videoId>3Gyc09Qroto</yt:vid\
+  eoId>\\n  <yt:channelId>UCsyT1C1M-QoHQREjsixgayQ</yt:channelId>\\n  <title>How
+  Dependencies Add to Your Software Stack Complexity — And Why It's Riskier Than
+  You Think</title>\\n  <link rel=\\\"alternate\\\"
+  href=\\\"https://www.youtube.com/watch?v=3Gyc09Qroto\\\"/>\\n  <author>\\n   \
+  <name>Qt
+  Group</name>\\n   <uri>https://www.youtube.com/channel/UCsyT1C1M-QoHQREjsixga\
+  yQ</uri>\\n  </author>\\n  <published>2026-09-16T08:40:44+00:00</published>\\\
+  n  <updated>2026-09-16T08:41:00+00:00</updated>\\n  <media:group>\\n   <media\
+  :title>How Dependencies Add to Your Software Stack Complexity — And Why It's
+  Riskier Than You Think</media:title>\\n   <media:content
+  url=\\\"https://www.youtube.com/v/3Gyc09Qroto?version=3\\\"
+  type=\\\"application/x-shockwave-flash\\\" width=\\\"640\\\"
+  height=\\\"390\\\"/>\\n   <media:thumbnail
+  url=\\\"https://i4.ytimg.com/vi/3Gyc09Qroto/hqdefault.jpg\\\"
+  width=\\\"480\\\" height=\\\"360\\\"/>\\n   <media:description>How do you know
+  if your tech stack is too complicated and why does it matter? Modern software
+  development moves fast: components are easy to pull in, but they can quickly
+  grow the complexity of your stack. At the same time, cybersecurity and
+  regulatory pressure keeps rising.\\n\\nWhat are software dependencies, and why
+  are they risky? The components you bring in often come with dependencies to
+  other components, which in turn, each come with their own vulnerabilities,
+  updates, and licenses, and their number grows easier than you think. Even a
+  very simple Hello World app can pull in 50–80 dependencies. A real,
+  proprietary software product easily reaches hundreds if not thousands of
+  components and managing all of them properly is not only complex, it's a
+  liability.\\n\\nSo why is managing dependencies a big deal? Because under new
+  regulation like the EU Cyber Resilience Act (CRA), the vendor is liable for
+  every dependency it ships, even when it was originally provided by an open
+  source community or another 3rd party. It means you carry the responsibility
+  for all of the dependencies in your software, including all their SBOMs,
+  vulnerability monitoring, threat and risk analysis, and maintenance
+  burden.\\n\\nThe point isn't to avoid dependencies altogether as many of them
+  bring real value. The point is to actually know what's in your stack, and look
+  for ways to reduce unnecessary sprawl. For example, you can consolidate on a
+  framework that already covers UI, middleware, connectivity, and protocols in
+  one, instead of managing dozens of components yourself.\\n\\n⏱
+  Timestamps\\n00:00 Why software stack complexity matters\\n00:29 What are
+  software dependencies?\\n01:07 A Hello World app = 50–80 dependencies\\n01:29
+  Why that number matters\\n02:03 EU Cyber Resilience Act (CRA): liability sits
+  with the vendor\\n02:34 How dependencies multiply fast\\n03:05 Do you actually
+  know what's in your stack?\\n03:19 Balancing dependencies, not eliminating
+  them\\n03:43 Consolidating with a framework that covers more out of the
+  box\\n04:02 Less time, less risk: built-in SBOMs &amp; vulnerability
+  management\\n\\nLearn more about reducing dependency risk and preparing for
+  CRA compliance with Qt:
+  https://www.qt.io/development/qt-framework/easier-cra-compliance\\n\\n#CyberR\
+  esilienceAct #CRA #SoftwareSupplyChain #SBOM
+  #SoftwareCompliance</media:description>\\n   <media:community>\\n    <media:s\
+  tarRating count=\\\"11\\\" average=\\\"5.00\\\" min=\\\"1\\\"
+  max=\\\"5\\\"/>\\n    <media:statistics
+  views=\\\"827\\\"/>\\n   </media:community>\\n  </media:group>\\n </entry>\\n
+  <entry>\\n  <id>yt:video:pRAy2axL0x0</id>\\n  <yt:videoId>pRAy2axL0x0</yt:vid\
+  eoId>\\n  <yt:channelId>UCsyT1C1M-QoHQREjsixgayQ</yt:channelId>\\n  <title>Wh\
+  ich Lights, Shadows, and Particles Can Your GPU Afford?</title>\\n  <link
+  rel=\\\"alternate\\\"
+  href=\\\"https://www.youtube.com/watch?v=pRAy2axL0x0\\\"/>\\n  <author>\\n   \
+  <name>Qt
+  Group</name>\\n   <uri>https://www.youtube.com/channel/UCsyT1C1M-QoHQREjsixga\
+  yQ</uri>\\n  </author>\\n  <published>2026-09-09T14:00:25+00:00</published>\\\
+  n  <updated>2026-09-27T00:21:45+00:00</updated>\\n  <media:group>\\n   <media\
+  :title>Which Lights, Shadows, and Particles Can Your GPU
+  Afford?</media:title>\\n   <media:content
+  url=\\\"https://www.youtube.com/v/pRAy2axL0x0?version=3\\\"
+  type=\\\"application/x-shockwave-flash\\\" width=\\\"640\\\"
+  height=\\\"390\\\"/>\\n   <media:thumbnail
+  url=\\\"https://i1.ytimg.com/vi/pRAy2axL0x0/hqdefault.jpg\\\"
+  width=\\\"480\\\" height=\\\"360\\\"/>\\n   <media:description>What do lights,
+  shadows, and particles cost you in performance? Lights, shadow maps,
+  reflection probes, and particles all charge the same GPU, and what is standard
+  practice on an immediate mode desktop GPU can be wasted work on a tiled one.
+  \\n\\nKey strategies covered: how to optimize shadow rendering performance
+  (seven lights held up until shadow casting was enabled, then dropped again
+  with point lights rendering cube maps), volume tiled forward shading for
+  scenes that need many lights, when a depth prepass is worth it and when it
+  only doubles geometry cost, how to reduce the cost of image based lighting
+  with time-sliced reflection probe updates, baked lighting vs dynamic global
+  illumination and why screen space GI fails when the light leaves the view, how
+  to cut particle overdraw with tighter mesh cutouts, and why Gaussian blur and
+  glow cost more than other screen space effects.\\n\\nFind the full session
+  that covers 3D technique choices and optimization options for building fluid
+  3D UIs here: https://www.youtube.com/watch?v=RMhIZL5nEic\\n\\n\\n00:00 What Do
+  Lights, Shadows, and Particles Cost You?\\n01:12 Multiple Light Sources:
+  Forward vs Deferred\\n02:28 Volume Tiled Forward Shading and Volumetric
+  Lights\\n03:35 When a Depth Prepass Is Worth It \\n04:39 Image Based Lighting
+  and Reflection Probe Updates\\n05:55 Baked Lighting vs Screen Space Global
+  Illumination\\n07:48 Reducing Particle Overdraw\\n09:27 Why Gaussian Blur and
+  Glow Are Expensive\\n\\n\\nLearn more: \\n- 3D Framework That Performs on
+  Real-World Hardware:
+  https://www.qt.io/development/qt-framework/3d-framework\\n- Find causes for
+  typical performance problems in your applications with QML Profiler:
+  https://doc.qt.io/qtcreator/creator-qml-performance-monitor.html\\n- Qt Quick
+  3D provides a high-level API for creating 3D content and 3D user interfaces
+  based on Qt Quick: https://doc.qt.io/qt-6/qtquick3d-index.html\\n- Vertex
+  packing blog: https://solidpixel.github.io/vertex_packing\\n\\n#3d #graphics
+  #ui #performanceoptimization #embedded
+  #qt</media:description>\\n   <media:community>\\n    <media:starRating
+  count=\\\"8\\\" average=\\\"5.00\\\" min=\\\"1\\\"
+  max=\\\"5\\\"/>\\n    <media:statistics
+  views=\\\"761\\\"/>\\n   </media:community>\\n  </media:group>\\n </entry>\\n
+  <entry>\\n  <id>yt:video:5XGJ19mdIRM</id>\\n  <yt:videoId>5XGJ19mdIRM</yt:vid\
+  eoId>\\n  <yt:channelId>UCsyT1C1M-QoHQREjsixgayQ</yt:channelId>\\n  <title>QG\
+  roundControl Runtime Customization Demo</title>\\n  <link
+  rel=\\\"alternate\\\"
+  href=\\\"https://www.youtube.com/watch?v=5XGJ19mdIRM\\\"/>\\n  <author>\\n   \
+  <name>Qt
+  Group</name>\\n   <uri>https://www.youtube.com/channel/UCsyT1C1M-QoHQREjsixga\
+  yQ</uri>\\n  </author>\\n  <published>2026-09-02T08:45:51+00:00</published>\\\
+  n  <updated>2026-09-21T05:34:03+00:00</updated>\\n  <media:group>\\n   <media\
+  :title>QGroundControl Runtime Customization
+  Demo</media:title>\\n   <media:content
+  url=\\\"https://www.youtube.com/v/5XGJ19mdIRM?version=3\\\"
+  type=\\\"application/x-shockwave-flash\\\" width=\\\"640\\\"
+  height=\\\"390\\\"/>\\n   <media:thumbnail
+  url=\\\"https://i2.ytimg.com/vi/5XGJ19mdIRM/hqdefault.jpg\\\"
+  width=\\\"480\\\" height=\\\"360\\\"/>\\n   <media:description>Protocol
+  vocabulary, operator panels, maps, and branding defined in configuration files
+  read at startup, with no edits to QGroundControl's mainline
+  sources.\\n\\nDrone manufacturers customize QGroundControl for their specific
+  use cases through its compile-time extension. Even modest customizations, like
+  a new panel, new MAVLink messages, or extra menu options, require time and a
+  learning curve. \\n\\nMaintaining the fork against upstream releases is then
+  an additional cost proportional to what was changed. Every subsequent release
+  becomes a merge effort, upgrades are deferred, and security fixes are
+  backported by hand.\\n\\nA runtime configuration layer removes that
+  requirement for the changes that define a product.\\n\\nLearn more at:
+  https://www.qt.io/development/qgroundcontrol-runtime-customization-powered-by\
+  -qt</media:description>\\n   <media:community>\\n    <media:starRating
+  count=\\\"17\\\" average=\\\"5.00\\\" min=\\\"1\\\"
+  max=\\\"5\\\"/>\\n    <media:statistics
+  views=\\\"1983\\\"/>\\n   </media:community>\\n  </media:group>\\n </entry>\\n
+  <entry>\\n  <id>yt:video:ekC8cEpEUs4</id>\\n  <yt:videoId>ekC8cEpEUs4</yt:vid\
+  eoId>\\n  <yt:channelId>UCsyT1C1M-QoHQREjsixgayQ</yt:channelId>\\n  <title>How
+  Qt Makes Agentic Development Production-Ready for Embedded
+  Hardware</title>\\n  <link rel=\\\"alternate\\\"
+  href=\\\"https://www.youtube.com/shorts/ekC8cEpEUs4\\\"/>\\n  <author>\\n   <\
+  name>Qt
+  Group</name>\\n   <uri>https://www.youtube.com/channel/UCsyT1C1M-QoHQREjsixga\
+  yQ</uri>\\n  </author>\\n  <published>2026-08-24T16:00:01+00:00</published>\\\
+  n  <updated>2026-09-13T13:04:57+00:00</updated>\\n  <media:group>\\n   <media\
+  :title>How Qt Makes Agentic Development Production-Ready for Embedded
+  Hardware</media:title>\\n   <media:content
+  url=\\\"https://www.youtube.com/v/ekC8cEpEUs4?version=3\\\"
+  type=\\\"application/x-shockwave-flash\\\" width=\\\"640\\\"
+  height=\\\"390\\\"/>\\n   <media:thumbnail
+  url=\\\"https://i2.ytimg.com/vi/ekC8cEpEUs4/hqdefault.jpg\\\"
+  width=\\\"480\\\" height=\\\"360\\\"/>\\n   <media:description>What makes
+  agentic development production-ready for embedded hardware?
+  \\n\\nCross-platform development is complex for AI agents. On desktop,
+  performance is rarely the constraint, but across multiple targets, especially
+  embedded, performance becomes critical. Qt's agent skills and MCP services are
+  purpose-built for cross-platform development and for the constraints of
+  different target hardware. The dedicated QML profiling skill lets an agent
+  read live performance data from the real hardware target, see that the frame
+  rate is short of where it needs to be, adjust the QML, and re-deploy without a
+  human in the middle. \\n\\nThat is the whole agentic workflow orchestrated
+  from framework to toolchain to target, and the generated code stays lean
+  because the agent follows the best practices we've taught them.\\n\\nWatch the
+  full explainer in Related Videos.
+  \\n\\n#agenticai  #embeddedsoftware  #qt  #agentskills  #aiagents  #agenticwo\
+  rkflows
+  #agenticengineering</media:description>\\n   <media:community>\\n    <media:s\
+  tarRating count=\\\"15\\\" average=\\\"5.00\\\" min=\\\"1\\\"
+  max=\\\"5\\\"/>\\n    <media:statistics
+  views=\\\"594\\\"/>\\n   </media:community>\\n  </media:group>\\n </entry>\\n
+  <entry>\\n  <id>yt:video:pAoAQ__CHEw</id>\\n  <yt:videoId>pAoAQ__CHEw</yt:vid\
+  eoId>\\n  <yt:channelId>UCsyT1C1M-QoHQREjsixgayQ</yt:channelId>\\n  <title>Can
+  AI Agents Optimize UI Code for Target Embedded Hardware? #agenticworkflows
+  #embeddedsystems</title>\\n  <link rel=\\\"alternate\\\"
+  href=\\\"https://www.youtube.com/shorts/pAoAQ__CHEw\\\"/>\\n  <author>\\n   <\
+  name>Qt
+  Group</name>\\n   <uri>https://www.youtube.com/channel/UCsyT1C1M-QoHQREjsixga\
+  yQ</uri>\\n  </author>\\n  <published>2026-08-13T15:00:08+00:00</published>\\\
+  n  <updated>2026-09-07T09:58:41+00:00</updated>\\n  <media:group>\\n   <media\
+  :title>Can AI Agents Optimize UI Code for Target Embedded Hardware?
+  #agenticworkflows #embeddedsystems</media:title>\\n   <media:content
+  url=\\\"https://www.youtube.com/v/pAoAQ__CHEw?version=3\\\"
+  type=\\\"application/x-shockwave-flash\\\" width=\\\"640\\\"
+  height=\\\"390\\\"/>\\n   <media:thumbnail
+  url=\\\"https://i1.ytimg.com/vi/pAoAQ__CHEw/hqdefault.jpg\\\"
+  width=\\\"480\\\" height=\\\"360\\\"/>\\n   <media:description>Yes. AI agents
+  can optimize UI code for target embedded hardware, as long as you keep the
+  hardware-in-the-loop. Wired to a real development board, agent skills and a
+  retrieval database let agents pull live data off the device, write drivers,
+  check the feedback, and tune the code for the hardware it actually runs
+  on.\\n\\nWatch the full panel on demand in Agentic Development for Embedded
+  Devices: From Experiment to Production, where four practitioners cover where
+  they draw the line on trust and autonomy.\\n\\n#hardwareintheloop #agenticai
+  #embeddedsoftware #qt #agentskills #aiagents #embeddeddevelopment\\n\\nFind
+  out more on achieving production-grade productivity with AI across platforms
+  here:
+  https://www.qt.io/development/agentic-development</media:description>\\n   <m\
+  edia:community>\\n    <media:starRating count=\\\"5\\\" average=\\\"5.00\\\"
+  min=\\\"1\\\" max=\\\"5\\\"/>\\n    <media:statistics
+  views=\\\"488\\\"/>\\n   </media:community>\\n  </media:group>\\n </entry>\\n
+  <entry>\\n  <id>yt:video:j3pHFzsEqtE</id>\\n  <yt:videoId>j3pHFzsEqtE</yt:vid\
+  eoId>\\n  <yt:channelId>UCsyT1C1M-QoHQREjsixgayQ</yt:channelId>\\n  <title>Is
+  Texture Read Bandwidth Your Real Bottleneck?</title>\\n  <link
+  rel=\\\"alternate\\\"
+  href=\\\"https://www.youtube.com/watch?v=j3pHFzsEqtE\\\"/>\\n  <author>\\n   \
+  <name>Qt
+  Group</name>\\n   <uri>https://www.youtube.com/channel/UCsyT1C1M-QoHQREjsixga\
+  yQ</uri>\\n  </author>\\n  <published>2026-08-04T09:00:19+00:00</published>\\\
+  n  <updated>2026-09-07T21:31:17+00:00</updated>\\n  <media:group>\\n   <media\
+  :title>Is Texture Read Bandwidth Your Real
+  Bottleneck?</media:title>\\n   <media:content
+  url=\\\"https://www.youtube.com/v/j3pHFzsEqtE?version=3\\\"
+  type=\\\"application/x-shockwave-flash\\\" width=\\\"640\\\"
+  height=\\\"390\\\"/>\\n   <media:thumbnail
+  url=\\\"https://i3.ytimg.com/vi/j3pHFzsEqtE/hqdefault.jpg\\\"
+  width=\\\"480\\\" height=\\\"360\\\"/>\\n   <media:description>Materials and
+  shaders running slow on embedded hardware? Where's the bottleneck? Texture
+  read bandwidth is one of the most common bottlenecks in real-time 3D, the
+  register pool is divided among shader threads so precision affects how many
+  run at once, and fragment shader work is paid per pixel rather than per
+  vertex. \\n\\nThis walkthrough covers how to optimize PBR materials for
+  embedded GPUs, why GPUs stall on texture reads, why channel packing makes one
+  four-channel texture cheaper than four single-channel textures, what causes
+  texture cache misses in shaders, when to move shader code from the fragment
+  shader to the vertex shader, how to lower shader precision on mobile and
+  embedded GPUs, and how to reduce texture bandwidth in 3D UIs through texture
+  size, mipmapping, and texture compression.\\n\\nFind the full session that
+  covers 3D technique choices and optimization options for building fluid 3D UIs
+  here: https://www.youtube.com/watch?v=RMhIZL5nEic\\n\\n\\n00:00 How to Reduce
+  Texture Bandwidth in 3D UIs\\n00:56 PBR and Shading Optimizations\\n03:12
+  Channel Packing: Four-Channel Textures\\n05:12 When to Move Shader Code from
+  the Fragment Shader\\n05:59 How to Lower Shader Precision on Mobile &amp;
+  Embedded\\n07:56 Mipmapping: a Visual Fix and a Performance Win\\n08:35
+  Texture Compression: Block Compression, BC1 &amp; ASTC\\n\\n\\nLearn more:
+  \\n- 3D Framework That Performs on Real-World Hardware:
+  https://www.qt.io/development/qt-framework/3d-framework\\n- Find causes for
+  typical performance problems in your applications with QML Profiler:
+  https://doc.qt.io/qtcreator/creator-qml-performance-monitor.html\\n- Qt Quick
+  3D provides a high-level API for creating 3D content and 3D user interfaces
+  based on Qt Quick: https://doc.qt.io/qt-6/qtquick3d-index.html\\n- GPU Cache
+  Hierarchy blog post:
+  https://charlesgrassi.dev/blog/gpu-cache-hierarchy/\\n\\n#3d #graphics #ui
+  #performanceoptimization #embedded
+  #qt</media:description>\\n   <media:community>\\n    <media:starRating
+  count=\\\"4\\\" average=\\\"5.00\\\" min=\\\"1\\\"
+  max=\\\"5\\\"/>\\n    <media:statistics
+  views=\\\"337\\\"/>\\n   </media:community>\\n  </media:group>\\n </entry>\\n
+  <entry>\\n  <id>yt:video:PAt1K1LY9Kg</id>\\n  <yt:videoId>PAt1K1LY9Kg</yt:vid\
+  eoId>\\n  <yt:channelId>UCsyT1C1M-QoHQREjsixgayQ</yt:channelId>\\n  <title>How
+  do you Optimize Mesh Rendering on Embedded Hardware?</title>\\n  <link
+  rel=\\\"alternate\\\"
+  href=\\\"https://www.youtube.com/watch?v=PAt1K1LY9Kg\\\"/>\\n  <author>\\n   \
+  <name>Qt
+  Group</name>\\n   <uri>https://www.youtube.com/channel/UCsyT1C1M-QoHQREjsixga\
+  yQ</uri>\\n  </author>\\n  <published>2026-07-30T13:23:55+00:00</published>\\\
+  n  <updated>2026-09-07T22:50:41+00:00</updated>\\n  <media:group>\\n   <media\
+  :title>How do you Optimize Mesh Rendering on Embedded
+  Hardware?</media:title>\\n   <media:content
+  url=\\\"https://www.youtube.com/v/PAt1K1LY9Kg?version=3\\\"
+  type=\\\"application/x-shockwave-flash\\\" width=\\\"640\\\"
+  height=\\\"390\\\"/>\\n   <media:thumbnail
+  url=\\\"https://i1.ytimg.com/vi/PAt1K1LY9Kg/hqdefault.jpg\\\"
+  width=\\\"480\\\" height=\\\"360\\\"/>\\n   <media:description>Key strategies
+  covered in this walkthrough: how to reduce polygon count in 3D UIs without
+  losing visual quality, why small triangles are bad for GPU performance, when
+  to use instancing in real-time 3D rendering (lifting a 117K-vertex scene from
+  30 FPS to 46 FPS on an integrated laptop GPU), how to optimize GPU vertex
+  cache via the tipsify algorithm, and how to reduce vertex memory bandwidth in
+  3D UIs through vertex packing and normal compression.\\n\\nFind the full
+  session that covers 3D technique choices and optimization options for building
+  fluid 3D UIs here: https://www.youtube.com/watch?v=RMhIZL5nEic\\n\\n\\n00:12
+  Why Vertex Shaders are Heavy on Embedded Hardware\\n00:53 Level of Detail
+  Strategies\\n01:41 Optimizing Triangle Geometry\\n02:18 When to use Instancing
+  in Real-Time 3D Rendering\\n02:56 Optimizing Vertex Cache Locality\\n06:24
+  Practical Instancing &amp; Benchmarking Examples\\n07:41 Qt Quick 3D Code
+  Examples\\n\\n\\nLearn more: \\n- 3D Framework That Performs on Real-World
+  Hardware: https://www.qt.io/development/qt-framework/3d-framework\\n- Find
+  causes for typical performance problems in your applications with QML
+  Profiler: https://doc.qt.io/qtcreator/creator-qml-performance-monitor.html\\n-
+  Qt Quick 3D provides a high-level API for creating 3D content and 3D user
+  interfaces based on Qt Quick: https://doc.qt.io/qt-6/qtquick3d-index.html\\n-
+  Vertex packing blog: https://solidpixel.github.io/vertex_packing\\n\\n#3d
+  #graphics #ui #performanceoptimization #embedded
+  #qt</media:description>\\n   <media:community>\\n    <media:starRating
+  count=\\\"14\\\" average=\\\"5.00\\\" min=\\\"1\\\"
+  max=\\\"5\\\"/>\\n    <media:statistics
+  views=\\\"376\\\"/>\\n   </media:community>\\n  </media:group>\\n </entry>\\n
+  <entry>\\n  <id>yt:video:H7LXkS2l2do</id>\\n  <yt:videoId>H7LXkS2l2do</yt:vid\
+  eoId>\\n  <yt:channelId>UCsyT1C1M-QoHQREjsixgayQ</yt:channelId>\\n  <title>Is
+  Agentic Development Ready for Real Production Software?</title>\\n  <link
+  rel=\\\"alternate\\\"
+  href=\\\"https://www.youtube.com/shorts/H7LXkS2l2do\\\"/>\\n  <author>\\n   <\
+  name>Qt
+  Group</name>\\n   <uri>https://www.youtube.com/channel/UCsyT1C1M-QoHQREjsixga\
+  yQ</uri>\\n  </author>\\n  <published>2026-07-21T07:00:03+00:00</published>\\\
+  n  <updated>2026-09-06T20:58:34+00:00</updated>\\n  <media:group>\\n   <media\
+  :title>Is Agentic Development Ready for Real Production
+  Software?</media:title>\\n   <media:content
+  url=\\\"https://www.youtube.com/v/H7LXkS2l2do?version=3\\\"
+  type=\\\"application/x-shockwave-flash\\\" width=\\\"640\\\"
+  height=\\\"390\\\"/>\\n   <media:thumbnail
+  url=\\\"https://i1.ytimg.com/vi/H7LXkS2l2do/hqdefault.jpg\\\"
+  width=\\\"480\\\" height=\\\"360\\\"/>\\n   <media:description>Agentic
+  development speeds up software delivery, but the harder question is whether it
+  holds up in real-life production. Building everything from scratch with an AI
+  agent multiplies risk. Using a mature framework as the foundation reduces
+  it.\\n\\nQt is well-known to generic LLMs like Claude, GPT, and Gemini because
+  its open-source nature has included a large amount of Qt code and
+  documentation in their training data for years. Qt’s AI-powered development
+  tools give your agents access to the Qt Framework -specific knowledge,
+  context, and capabilities that generic LLMs often lack.\\n\\nWatch the full
+  related explainer video to learn about the three benefits of agentic
+  development on a mature framework: cross-platform and embedded performance,
+  lower token cost, and production stability.\\n\\n---  \\nFind out more on
+  achieving production-grade productivity with AI across platforms here:
+  https://www.qt.io/development/agentic-development\\n\\n#agenticai  #embeddeds\
+  oftware  #qt  #aicoding  #aiagents  #agenticworkflows #softwaredevelopment
+  #llm</media:description>\\n   <media:community>\\n    <media:starRating
+  count=\\\"9\\\" average=\\\"5.00\\\" min=\\\"1\\\"
+  max=\\\"5\\\"/>\\n    <media:statistics
+  views=\\\"1018\\\"/>\\n   </media:community>\\n  </media:group>\\n </entry>\\n
+  <entry>\\n  <id>yt:video:RvjW88eaUck</id>\\n  <yt:videoId>RvjW88eaUck</yt:vid\
+  eoId>\\n  <yt:channelId>UCsyT1C1M-QoHQREjsixgayQ</yt:channelId>\\n  <title>Wh\
+  at's Slowing Down Your 3D UIs? Diagnose Performance Issues with
+  Profiling?</title>\\n  <link rel=\\\"alternate\\\"
+  href=\\\"https://www.youtube.com/watch?v=RvjW88eaUck\\\"/>\\n  <author>\\n   \
+  <name>Qt
+  Group</name>\\n   <uri>https://www.youtube.com/channel/UCsyT1C1M-QoHQREjsixga\
+  yQ</uri>\\n  </author>\\n  <published>2026-07-16T11:37:30+00:00</published>\\\
+  n  <updated>2026-09-27T08:06:49+00:00</updated>\\n  <media:group>\\n   <media\
+  :title>What's Slowing Down Your 3D UIs? Diagnose Performance Issues with
+  Profiling?</media:title>\\n   <media:content
+  url=\\\"https://www.youtube.com/v/RvjW88eaUck?version=3\\\"
+  type=\\\"application/x-shockwave-flash\\\" width=\\\"640\\\"
+  height=\\\"390\\\"/>\\n   <media:thumbnail
+  url=\\\"https://i3.ytimg.com/vi/RvjW88eaUck/hqdefault.jpg\\\"
+  width=\\\"480\\\" height=\\\"360\\\"/>\\n   <media:description>What's actually
+  slowing down your 3D UIs — and how would you know? An FPS counter tells you
+  something is wrong. It doesn't tell you what. This video is a primer on how to
+  diagnose performance issues in 3D UI applications: why profiling beats
+  guessing, the profiling tools available across hardware vendors, and what each
+  surfaces. Profiling tells you whether you're CPU-bound or GPU-bound and which
+  draw calls are heavy, almost instantly, and it makes A/B testing meaningful
+  because you learn not just what worked but why.\\n\\nTools covered: the QML
+  Profiler for Qt Quick 3D and any QML application, Intel Graphics Performance
+  Analyzers for draw call timings and frame composition, VTune for CPU hot paths
+  in a flame graph, Nsight Graphics for NVIDIA draw call timings and shader
+  debugging, AMD GPU Profiler and uMicroprof for AMD, Arm Performance Studio for
+  mobile and embedded hardware, and RenderDoc as the industry-standard 3D
+  debugger.\\n\\nFind the full session that covers 3D technique choices and
+  optimization options for building fluid 3D UIs here:
+  https://www.youtube.com/watch?v=RMhIZL5nEic\\n\\n\\n01:13 GPU Profiling Tools
+  for Desktop, Mobile, and Embedded Hardware\\n02:04 How to read the QML
+  Profiler\\n02:54 Importance of Profiling\\n\\n\\nLearn more: \\n- 3D Framework
+  That Performs on Real-World Hardware:
+  https://www.qt.io/development/qt-framework/3d-framework\\n- Find causes for
+  typical performance problems in your applications with QML Profiler:
+  https://doc.qt.io/qtcreator/creator-qml-performance-monitor.html\\n- Qt Quick
+  3D provides a high-level API for creating 3D content and 3D user interfaces
+  based on Qt Quick: https://doc.qt.io/qt-6/qtquick3d-index.html\\n\\n#3d
+  #graphics #ui #performanceoptimization #embedded
+  #qt</media:description>\\n   <media:community>\\n    <media:starRating
+  count=\\\"12\\\" average=\\\"5.00\\\" min=\\\"1\\\"
+  max=\\\"5\\\"/>\\n    <media:statistics
+  views=\\\"222\\\"/>\\n   </media:community>\\n  </media:group>\\n </entry>\\n
+  <entry>\\n  <id>yt:video:S4ZNB1VsoL8</id>\\n  <yt:videoId>S4ZNB1VsoL8</yt:vid\
+  eoId>\\n  <yt:channelId>UCsyT1C1M-QoHQREjsixgayQ</yt:channelId>\\n  <title>AI
+  for Embedded: Production-Grade Agentic Development</title>\\n  <link
+  rel=\\\"alternate\\\"
+  href=\\\"https://www.youtube.com/watch?v=S4ZNB1VsoL8\\\"/>\\n  <author>\\n   \
+  <name>Qt
+  Group</name>\\n   <uri>https://www.youtube.com/channel/UCsyT1C1M-QoHQREjsixga\
+  yQ</uri>\\n  </author>\\n  <published>2026-07-16T10:41:02+00:00</published>\\\
+  n  <updated>2026-09-28T02:37:33+00:00</updated>\\n  <media:group>\\n   <media\
+  :title>AI for Embedded: Production-Grade Agentic
+  Development</media:title>\\n   <media:content
+  url=\\\"https://www.youtube.com/v/S4ZNB1VsoL8?version=3\\\"
+  type=\\\"application/x-shockwave-flash\\\" width=\\\"640\\\"
+  height=\\\"390\\\"/>\\n   <media:thumbnail
+  url=\\\"https://i4.ytimg.com/vi/S4ZNB1VsoL8/hqdefault.jpg\\\"
+  width=\\\"480\\\" height=\\\"360\\\"/>\\n   <media:description>How do you
+  actually implement agentic development for embedded devices, and what has to
+  be in place before you can trust the output?\\n\\nThree practitioners talk
+  through what agentic workflows look like on real embedded targets, where AI
+  agents fall short, and how regulated industries are moving from &quot;we won't
+  even touch AI assistance&quot; to committed targets for AI-generated code
+  inside the codebase.\\n\\nJump to the insights:\\n\\n▶ 02:50 — The
+  &quot;Embedded Constraints&quot; reality check\\n▶ 07:44 — Can you trust AI
+  agents?\\n▶ 18:00 — Hardware-in-the-loop optimization
+  demo\\n\\n—\\n\\nPanelists\\n- Jacob Beningo, CEO of Beningo Embedded
+  Group\\n- Przemyslaw Nogaj, Head of HMI Technology at SpyroSoft\\n- Peter
+  Schneider, Principal of Product Management at Qt Group\\nHosted by Kimmo
+  Leppälä, Senior Director at Qt Group\\n\\nChapters\\n02:47 Agentic development
+  in practice: how the panel uses it today\\n07:03 Where AI agents fall short:
+  trust and the human in the loop\\n13:40 Regulated industries and the EU Cyber
+  Resilience Act\\n17:14 Hardware-in-the-loop: optimizing agentic code on real
+  embedded targets\\n20:42 Local models, cloud constraints, and skills on
+  device\\n24:48 The cost of AI (ai token usage and token budgets, model
+  routing, and ROI) vs human labor cost\\n32:44 From embedded developers to
+  embedded systems engineers\\n34:09 What agentic development changes about
+  hiring and training\\n36:37 Panel's final takeaways on agentic development
+  direction\\n\\n\\nLearn more: \\n- Production-Grade Productivity with AI
+  Across Platforms: https://www.qt.io/development/agentic-development\\n-
+  Agentic AI over mere AI-Assisted Software Development:
+  https://www.qt.io/software-insights/agentic-workflows-and-qt</media:descripti\
+  on>\\n   <media:community>\\n    <media:starRating count=\\\"8\\\"
+  average=\\\"5.00\\\" min=\\\"1\\\" max=\\\"5\\\"/>\\n    <media:statistics
+  views=\\\"261\\\"/>\\n   </media:community>\\n  </media:group>\\n </entry>\\n
+  <entry>\\n  <id>yt:video:z_NG2NGNGlA</id>\\n  <yt:videoId>z_NG2NGNGlA</yt:vid\
+  eoId>\\n  <yt:channelId>UCsyT1C1M-QoHQREjsixgayQ</yt:channelId>\\n  <title>How
+  to Reduce Token Usage in Agentic AI Workflows</title>\\n  <link
+  rel=\\\"alternate\\\"
+  href=\\\"https://www.youtube.com/shorts/z_NG2NGNGlA\\\"/>\\n  <author>\\n   <\
+  name>Qt
+  Group</name>\\n   <uri>https://www.youtube.com/channel/UCsyT1C1M-QoHQREjsixga\
+  yQ</uri>\\n  </author>\\n  <published>2026-07-09T10:00:39+00:00</published>\\\
+  n  <updated>2026-09-16T20:16:54+00:00</updated>\\n  <media:group>\\n   <media\
+  :title>How to Reduce Token Usage in Agentic AI
+  Workflows</media:title>\\n   <media:content
+  url=\\\"https://www.youtube.com/v/z_NG2NGNGlA?version=3\\\"
+  type=\\\"application/x-shockwave-flash\\\" width=\\\"640\\\"
+  height=\\\"390\\\"/>\\n   <media:thumbnail
+  url=\\\"https://i3.ytimg.com/vi/z_NG2NGNGlA/hqdefault.jpg\\\"
+  width=\\\"480\\\" height=\\\"360\\\"/>\\n   <media:description>To reduce token
+  usage in agentic AI workflows, don't have the agent build everything from
+  nothing. A stable, mature framework as the foundation makes agentic
+  development both faster and cheaper.\\n\\nThere's a real cost to AI, and it
+  climbs fast when the agent has to rediscover a codebase or API from scratch.
+  Every token an agent sends to an LLM costs money. Every extra iteration costs
+  time. A stable, mature framework changes the math. The agent works against a
+  known foundation rather than inventing one, so fewer tokens go toward figuring
+  out the ground rules, and more go toward useful output.\\n\\nWatch the full
+  related explainer video on ⁨@QtStudios channel and learn about the three
+  benefits of agentic development with Qt. \\n\\n#aitokens
+  #agenticai  #embeddedsoftware  #qt  #aicoding  #aiagents  #agenticworkflows
+  \\n\\n---\\n\\nFind out more on achieving production-grade productivity with
+  AI across platforms here:
+  https://www.qt.io/development/agentic-development</media:description>\\n   <m\
+  edia:community>\\n    <media:starRating count=\\\"9\\\" average=\\\"5.00\\\"
+  min=\\\"1\\\" max=\\\"5\\\"/>\\n    <media:statistics
+  views=\\\"11456\\\"/>\\n   </media:community>\\n  </media:group>\\n
+  </entry>\\n</feed>\\n\",\"timestamp\":1790720135798}}"
 workbench.activity.pinnedViewlets2: '[{"id":"workbench.view.explorer","pinned":true,"visible":false,"order":0},{"id":"workbench.view.search","pinned":true,"visible":false,"order":1},{"id":"workbench.view.scm","pinned":true,"visible":false,"order":2},{"id":"workbench.view.debug","pinned":true,"visible":false,"order":3},{"id":"workbench.view.remote","pinned":true,"visible":false,"order":4},{"id":"workbench.view.extensions","pinned":true,"visible":false,"order":4},{"id":"workbench.view.extension.test","pinned":true,"visible":false,"order":6},{"id":"workbench.view.extension.references-view","pinned":true,"visible":false,"order":7},{"id":"workbench.view.voiceTranscriptsContainer","pinned":true,"visible":false,"order":10},{"id":"workbench.view.extension.cspell-info-explorer","pinned":true,"visible":false,"order":19},{"id":"workbench.view.extension.cspell-regexp-explorer","pinned":true,"visible":false,"order":20},{"id":"workbench.view.extension.godotTools","pinned":false,"visible":false,"order":15},{"id":"workbench.view.extension.cmake-view","pinned":true,"visible":false,"order":17},{"id":"workbench.view.extension.python","pinned":true,"visible":false,"order":16},{"id":"workbench.view.extension.rustSyntaxTreeContainer","pinned":true,"visible":false,"order":18},{"id":"workbench.view.extension.flutter","pinned":true,"visible":false,"order":9},{"id":"workbench.view.extension.flutterPropertyEditorContainer","pinned":true,"visible":false,"order":10},{"id":"workbench.view.extension.sidebarDevToolsContainer","pinned":true,"visible":false,"order":11},{"id":"workbench.view.extension.sidebarDevToolsInspectorContainer","pinned":true,"visible":false,"order":12},{"id":"workbench.view.extension.sidebarDevToolsDeepLinksContainer","pinned":true,"visible":false,"order":13},{"id":"workbench.view.extension.sidebarWidgetPreviewContainer","pinned":true,"visible":false,"order":14}]'
 workbench.activity.placeholderViewlets: "[{\"id\":\"workbench.view.explorer\",\
   \"themeIcon\":{\"id\":\"explorer-view-icon\"},\"name\":\"Explorer\",\"isBuilt\
@@ -68,15 +1158,16 @@ workbench.activity.placeholderViewlets: "[{\"id\":\"workbench.view.explorer\",\
   \"Godot
   Tools\",\"isBuiltin\":false,\"views\":[{}]},{\"id\":\"workbench.view.extensio\
   n.cmake-view\",\"themeIcon\":{\"id\":\"cmake-tools-cmake-view-2\"},\"name\":\
-  \"CMake\",\"isBuiltin\":false,\"views\":[{\"when\":\"cmake:enableFullFeatureS\
-  et\"},{\"when\":\"cmake:enableFullFeatureSet\"},{\"when\":\"cmake:enableFullF\
-  eatureSet\"},{\"when\":\"cmake:enableFullFeatureSet\"}]},{\"id\":\"workbench.\
-  view.extension.python\",\"iconUrl\":{\"$mid\":1,\"path\":\"%%EXTENSION_DATA_P\
-  ATH%%/ms-python.vscode-python-envs-1.36.0-universal/files/logo.svg\",\"scheme\
-  \":\"file\"},\"name\":\"Python\",\"isBuiltin\":false,\"views\":[{\"when\":\"c\
-  onfig.python.useEnvironmentsExtension\"},{\"when\":\"config.python.useEnviron\
-  mentsExtension\"}]},{\"id\":\"workbench.view.extension.rustSyntaxTreeContainer\
-  \",\"themeIcon\":{\"id\":\"list-tree\"},\"name\":\"Rust Syntax
+  \"CMake\",\"isBuiltin\":false,\"views\":[{\"when\":\"cmake:isInitializing &&
+  !cmake:enableFullFeatureSet\"},{\"when\":\"cmake:enableFullFeatureSet\"},{\"w\
+  hen\":\"cmake:enableFullFeatureSet\"},{\"when\":\"cmake:enableFullFeatureSet\
+  \"},{\"when\":\"cmake:enableFullFeatureSet\"}]},{\"id\":\"workbench.view.exte\
+  nsion.python\",\"iconUrl\":{\"$mid\":1,\"path\":\"%%EXTENSION_DATA_PATH%%/ms-\
+  python.vscode-python-envs-1.38.0-universal/files/logo.svg\",\"scheme\":\"file\
+  \"},\"name\":\"Python\",\"isBuiltin\":false,\"views\":[{\"when\":\"config.pyt\
+  hon.useEnvironmentsExtension\"},{\"when\":\"config.python.useEnvironmentsExte\
+  nsion\"}]},{\"id\":\"workbench.view.extension.rustSyntaxTreeContainer\",\"the\
+  meIcon\":{\"id\":\"list-tree\"},\"name\":\"Rust Syntax
   Tree\",\"isBuiltin\":false,\"views\":[{\"when\":\"config.rust-analyzer.showSy\
   ntaxTree &&
   inRustProject\"}]},{\"id\":\"workbench.view.extension.flutter\",\"iconUrl\":{\
@@ -130,8 +1221,8 @@ workbench.auxiliarybar.placeholderPanels: '[{"id":"workbench.panel.chat","themeI
   !chatAccountPolicyGateActive || !chatAccountPolicyGateActive &&
   !chatSetupDisabledInWorkspace && !chatSetupHidden &&
   !config.chat.disableAIFeatures"}]},{"id":"terminal","themeIcon":{"id":"terminal-view-icon"},"name":"Terminal","isBuiltin":true,"views":[{}]},{"id":"workbench.view.extension.codeium","name":"Windsurf","isBuiltin":false},{"id":"workbench.view.extension.continue","iconUrl":{"$mid":1,"path":"%%EXTENSION_DATA_PATH%%/continue.continue-2.0.0-linux-x64/media/sidebar-icon.png","scheme":"file"},"name":"Continue","isBuiltin":false,"views":[{}]}]'
-workbench.auxiliaryBar.size: "606"
-workbench.editor.languageDetectionOpenedLanguages.global: '[["shellscript",true],["json",true],["plaintext",true],["yaml",true],["jsonc",true],["nix",true]]'
+workbench.auxiliaryBar.size: "365"
+workbench.editor.languageDetectionOpenedLanguages.global: '[["shellscript",true],["json",true],["yaml",true],["nix",true],["plaintext",true],["jsonc",true]]'
 workbench.explorer.views.state.hidden: '[{"id":"outline","isHidden":false},{"id":"timeline","isHidden":false},{"id":"workbench.explorer.openEditorsView","isHidden":true},{"id":"workbench.explorer.fileView","isHidden":false},{"id":"npm","isHidden":true},{"id":"workbench.explorer.emptyView","isHidden":false},{"id":"dartDependencyTree","isHidden":false},{"id":"clangd.typeHierarchyView","isHidden":false},{"id":"clangd.memoryUsage","isHidden":false},{"id":"clangd.ast","isHidden":false},{"id":"rustDependencies","isHidden":false}]'
 workbench.newDefaultThemeNotification: "true"
 workbench.panel.alignment: center
@@ -157,7 +1248,11 @@ workbench.view.debug.state.hidden: '[{"id":"workbench.debug.welcome","isHidden":
 workbench.view.extension.codeium.state.hidden: '[{"id":"codeium.chatPanelView","isHidden":false}]'
 workbench.view.extension.continue.state.hidden: '[{"id":"continue.continueGUIView","isHidden":false}]'
 workbench.view.extension.cspellPanel.state.hidden: '[{"id":"cSpellIssuesViewByFile","isHidden":false},{"id":"cSpellIssuesViewByIssue","isHidden":false}]'
+workbench.view.extension.flutter.state.hidden: '[{"id":"dartFlutterSidebar","isHidden":false}]'
+workbench.view.extension.flutterPropertyEditorContainer.state.hidden: '[{"id":"flutterPropertyEditor","isHidden":false}]'
 workbench.view.extension.godotTools.state.hidden: '[{"id":"godotTools.scenePreview","isHidden":false}]'
+workbench.view.extension.sidebarDevToolsInspectorContainer.state.hidden: '[{"id":"sidebarDevToolsInspector","isHidden":false}]'
+workbench.view.extension.sidebarWidgetPreviewContainer.state.hidden: '[{"id":"sidebarWidgetPreview","isHidden":false}]'
 workbench.view.extension.test.state.hidden: '[{"id":"workbench.view.testing","isHidden":false},{"id":"workbench.view.testCoverage","isHidden":false}]'
 workbench.view.extensions.state.hidden: '[{"id":"workbench.views.extensions.marketplaceAccess","isHidden":false},{"id":"workbench.views.extensions.installed","isHidden":false},{"id":"workbench.views.extensions.searchOutdated","isHidden":false},{"id":"workbench.views.extensions.workspaceRecommendations","isHidden":false},{"id":"workbench.views.extensions.popular","isHidden":false},{"id":"workbench.views.extensions.searchRecentlyUpdated","isHidden":false},{"id":"workbench.views.extensions.otherRecommendations","isHidden":false},{"id":"extensions.recommendedList","isHidden":true},{"id":"workbench.views.extensions.enabled","isHidden":true},{"id":"workbench.views.mcp.installed","isHidden":false},{"id":"workbench.views.mcp.default.marketplace","isHidden":false},{"id":"workbench.views.mcp.default.welcomeView","isHidden":false},{"id":"workbench.views.extensions.disabled","isHidden":true},{"id":"workbench.views.extensions.marketplace","isHidden":false},{"id":"workbench.views.extensions.searchInstalled","isHidden":false},{"id":"workbench.views.extensions.searchEnabled","isHidden":false},{"id":"workbench.views.extensions.searchDisabled","isHidden":false},{"id":"workbench.views.extensions.searchBuiltin","isHidden":false},{"id":"workbench.views.extensions.searchWorkspaceUnsupported","isHidden":false},{"id":"workbench.views.extensions.builtinFeatureExtensions","isHidden":false},{"id":"workbench.views.extensions.builtinThemeExtensions","isHidden":false},{"id":"workbench.views.extensions.builtinProgrammingLanguageExtensions","isHidden":false},{"id":"workbench.views.extensions.untrustedUnsupportedExtensions","isHidden":false},{"id":"workbench.views.extensions.untrustedPartiallySupportedExtensions","isHidden":false},{"id":"workbench.views.extensions.virtualUnsupportedExtensions","isHidden":false},{"id":"workbench.views.extensions.virtualPartiallySupportedExtensions","isHidden":false},{"id":"workbench.views.extensions.deprecatedExtensions","isHidden":false},{"id":"workbench.views.mcp.marketplace","isHidden":false},{"id":"workbench.views.mcp.welcomeView","isHidden":false},{"id":"workbench.views.agentPlugins.installed","isHidden":false},{"id":"workbench.views.agentPlugins.default.marketplace","isHidden":true},{"id":"workbench.views.extensions.restartRequired","isHidden":false},{"id":"workbench.views.agentPlugins.marketplace","isHidden":false}]'
 workbench.view.search.state.hidden: '[{"id":"workbench.view.search","isHidden":false}]'
